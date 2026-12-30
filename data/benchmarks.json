@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-24T04:28:15+00:00",
+ "benchmarks": {
+  "SPY": {
+   "ticker": "SPY",
+   "nombre": "State Street SPDR S&P 500 ETF Trust",
+   "precio": 734.44,
+   "precio_fecha": "2026-12-23",
+   "retornos": {
+    "1a": 7.94,
+    "3a": 17.12,
+    "5a": 10.78,
+    "10a": 14.28
+   },
+   "volatilidad_3a": 16.14,
+   "volatilidad_5a": 17.56,
+   "max_drawdown_5a": 24.5,
+   "max_drawdown_10a": 33.72,
+   "dividend_yield_anual": 1.08,
+   "frecuencia": "trimestral",
+   "pagos_12m": 4,
+   "provenance": "Yahoo Finance chart API (range=20y, interval=1d, events=div,split)",
+   "fecha_actualizacion": "2026-12-24T04:28:15+00:00"
+  },
+  "QQQ": {
+   "ticker": "QQQ",
+   "nombre": "Invesco QQQ Trust",
+   "precio": 677.26,
+   "precio_fecha": "2026-12-23",
+   "retornos": {
+    "1a": 9.43,
+    "3a": 19.03,
+    "5a": 11.96,
+    "10a": 19.67
+   },
+   "volatilidad_3a": 22.14,
+   "volatilidad_5a": 23.8,
+   "max_drawdown_5a": 35.12,
+   "max_drawdown_10a": 35.12,
+   "dividend_yield_anual": 0.51,
+   "frecuencia": "trimestral",
+   "pagos_12m": 4,
+   "provenance": "Yahoo Finance chart API (range=20y, interval=1d, events=div,split)",
+   "fecha_actualizacion": "2026-12-24T04:28:15+00:00"
+  },
+  "SCHD": {
+   "ticker": "SCHD",
+   "nombre": "Schwab U.S. Dividend Equity ETF",
+   "precio": 34.51,
+   "precio_fecha": "2026-12-23",
+   "retornos": {
+    "1a": 29.41,
+    "3a": 14.96,
+    "5a": 9.23,
+    "10a": 12.66
+   },
+   "volatilidad_3a": 13.4,
+   "volatilidad_5a": 14.54,
+   "max_drawdown_5a": 16.84,
+   "max_drawdown_10a": 33.37,
+   "dividend_yield_anual": 3.06,
+   "frecuencia": "trimestral",
+   "pagos_12m": 4,
+   "provenance": "Yahoo Finance chart API (range=20y, interval=1d, events=div,split)",
+   "fecha_actualizacion": "2026-12-24T04:28:15+00:00"
+  }
+ }
+}

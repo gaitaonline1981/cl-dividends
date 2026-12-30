@@ -1,0 +1,3093 @@
+{
+  "A": {
+    "cartera": "A",
+    "nombre": "Conservadora",
+    "objetivo_rentabilidad": "3%–5% anual",
+    "status": "ok",
+    "metodo": "Selección: top MDQS entre elegibles (disponible BingX, frecuencia mensual o más, yield bruto y vol dentro de reglas). Pesos ∝ MDQS^2 con topes por instrumento y sector; remanente = efectivo.",
+    "reglas": {
+      "yield_bruto_min_pct": 3.0,
+      "yield_bruto_max_pct": 6.0,
+      "mdqs_min": 45,
+      "vol_max_pct": 10.0,
+      "max_peso_instrumento_pct": 12.0,
+      "max_peso_sector_pct": 40.0,
+      "max_peso_sector_excepciones_pct": {
+        "Bonos / Tesorería": 100.0
+      },
+      "max_posiciones": 12,
+      "obligatorio": [
+        "SGOV",
+        "BIL"
+      ]
+    },
+    "pesos": {
+      "JAAA": 0.107367,
+      "SGOV": 0.093572,
+      "PULS": 0.086353,
+      "FLRN": 0.085779,
+      "USFR": 0.085779,
+      "JPST": 0.085751,
+      "ICSH": 0.08515,
+      "MINT": 0.083672,
+      "SHY": 0.080642,
+      "VGSH": 0.080448,
+      "VUSB": 0.068009,
+      "BIL": 0.057478
+    },
+    "posiciones": [
+      {
+        "ticker": "JAAA",
+        "nombre": "Janus Henderson AAA CLO ETF",
+        "tipo": "ETF",
+        "sector": "Crédito / High Yield",
+        "peso": 0.107367,
+        "peso_pct": 10.74,
+        "yield_bruto_pct": 4.8,
+        "yield_neto_pct": 3.16,
+        "mdqs": 66.97,
+        "volatilidad_pct": 1.18,
+        "max_drawdown_pct": 2.6,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 50.42,
+        "proximo_ex_dividendo": "2027-01-21"
+      },
+      {
+        "ticker": "SGOV",
+        "nombre": "iShares 0-3 Month Treasury Bond ETF",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.093572,
+        "peso_pct": 9.36,
+        "yield_bruto_pct": 3.66,
+        "yield_neto_pct": 2.47,
+        "mdqs": 62.52,
+        "volatilidad_pct": 0.21,
+        "max_drawdown_pct": 0.03,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 100.33,
+        "proximo_ex_dividendo": "2027-01-16"
+      },
+      {
+        "ticker": "PULS",
+        "nombre": "PGIM Ultra Short Bond ETF",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.086353,
+        "peso_pct": 8.64,
+        "yield_bruto_pct": 4.35,
+        "yield_neto_pct": 2.89,
+        "mdqs": 60.06,
+        "volatilidad_pct": 0.53,
+        "max_drawdown_pct": 0.79,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 49.39,
+        "proximo_ex_dividendo": "2026-12-30"
+      },
+      {
+        "ticker": "FLRN",
+        "nombre": "State Street SPDR Bloomberg Investment Grade Floating Rate ETF",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.085779,
+        "peso_pct": 8.58,
+        "yield_bruto_pct": 4.25,
+        "yield_neto_pct": 2.82,
+        "mdqs": 59.86,
+        "volatilidad_pct": 1.21,
+        "max_drawdown_pct": 2.16,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 30.65,
+        "proximo_ex_dividendo": "2027-01-20"
+      },
+      {
+        "ticker": "USFR",
+        "nombre": "WisdomTree Floating Rate Treasury Fund",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.085779,
+        "peso_pct": 8.58,
+        "yield_bruto_pct": 3.72,
+        "yield_neto_pct": 2.45,
+        "mdqs": 59.86,
+        "volatilidad_pct": 0.31,
+        "max_drawdown_pct": 0.4,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 50.48,
+        "proximo_ex_dividendo": "2026-12-24"
+      },
+      {
+        "ticker": "JPST",
+        "nombre": "JPMorgan Ultra-Short Income ETF",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.085751,
+        "peso_pct": 8.58,
+        "yield_bruto_pct": 4.31,
+        "yield_neto_pct": 2.84,
+        "mdqs": 59.85,
+        "volatilidad_pct": 0.56,
+        "max_drawdown_pct": 0.59,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 50.32,
+        "proximo_ex_dividendo": "2027-01-12"
+      },
+      {
+        "ticker": "ICSH",
+        "nombre": "iShares Ultra Short Duration Bond Active ETF",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.08515,
+        "peso_pct": 8.52,
+        "yield_bruto_pct": 4.13,
+        "yield_neto_pct": 2.81,
+        "mdqs": 59.64,
+        "volatilidad_pct": 0.44,
+        "max_drawdown_pct": 0.62,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 50.18,
+        "proximo_ex_dividendo": "2027-01-16"
+      },
+      {
+        "ticker": "MINT",
+        "nombre": "PIMCO Enhanced Short Maturity Active Exchange-Traded Fund",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.083672,
+        "peso_pct": 8.37,
+        "yield_bruto_pct": 4.03,
+        "yield_neto_pct": 2.46,
+        "mdqs": 59.12,
+        "volatilidad_pct": 0.38,
+        "max_drawdown_pct": 2.16,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 100.6,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "SHY",
+        "nombre": "iShares 1-3 Year Treasury Bond ETF",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.080642,
+        "peso_pct": 8.06,
+        "yield_bruto_pct": 3.64,
+        "yield_neto_pct": 2.4,
+        "mdqs": 58.04,
+        "volatilidad_pct": 1.57,
+        "max_drawdown_pct": 4.98,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 81.08,
+        "proximo_ex_dividendo": "2027-01-16"
+      },
+      {
+        "ticker": "VGSH",
+        "nombre": "Vanguard Short-Term Treasury Index Fund ETF Shares",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.080448,
+        "peso_pct": 8.04,
+        "yield_bruto_pct": 3.47,
+        "yield_neto_pct": 2.4,
+        "mdqs": 57.97,
+        "volatilidad_pct": 1.57,
+        "max_drawdown_pct": 4.97,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 57.46,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "VUSB",
+        "nombre": "Vanguard Ultra-Short Bond ETF",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.068009,
+        "peso_pct": 6.8,
+        "yield_bruto_pct": 3.94,
+        "yield_neto_pct": 2.66,
+        "mdqs": 53.3,
+        "volatilidad_pct": 0.8,
+        "max_drawdown_pct": 1.52,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 49.255,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "BIL",
+        "nombre": "State Street SPDR Bloomberg 1-3 Month T-Bill ETF",
+        "tipo": "ETF",
+        "sector": "Bonos / Tesorería",
+        "peso": 0.057478,
+        "peso_pct": 5.75,
+        "yield_bruto_pct": 3.65,
+        "yield_neto_pct": 2.42,
+        "mdqs": 49.0,
+        "volatilidad_pct": 0.22,
+        "max_drawdown_pct": 0.03,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 91.28,
+        "proximo_ex_dividendo": "2027-01-20"
+      }
+    ],
+    "num_posiciones": 12,
+    "peso_invertido_pct": 100.0,
+    "efectivo_pct": 0.0,
+    "metricas_esperadas": {
+      "yield_bruto_ponderado_pct": 4.03,
+      "yield_neto_ponderado_pct": 2.67,
+      "mdqs_ponderado_invertido": 59.44,
+      "mdqs_cartera_con_efectivo": 59.44,
+      "volatilidad_media_ponderada_pct": 0.76,
+      "nota": "Volatilidad media ponderada de los componentes; NO es la volatilidad de la cartera (ver optimize.py para correlaciones y riesgo conjunto)."
+    },
+    "sectores_pct": {
+      "Bonos / Tesorería": 89.28,
+      "Crédito / High Yield": 10.74
+    },
+    "elegibles_count": 19,
+    "elegibles": [
+      "JAAA",
+      "SGOV",
+      "PULS",
+      "FLRN",
+      "USFR",
+      "JPST",
+      "ICSH",
+      "MINT",
+      "SHY",
+      "VGSH",
+      "VUSB",
+      "TBIL",
+      "BILS",
+      "CSHI",
+      "SHV",
+      "BIL",
+      "BIV",
+      "IEF",
+      "LQD"
+    ],
+    "exclusiones": [
+      {
+        "ticker": "ADC",
+        "motivo": "volatilidad 17.6% > límite 10.0%"
+      },
+      {
+        "ticker": "AGNC",
+        "motivo": "yield bruto 17.76% > máximo 6.0%"
+      },
+      {
+        "ticker": "AIPI",
+        "motivo": "yield bruto 40.24% > máximo 6.0%"
+      },
+      {
+        "ticker": "BKLN",
+        "motivo": "yield bruto 6.47% > máximo 6.0%"
+      },
+      {
+        "ticker": "BME",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "BST",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLM",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLOZ",
+        "motivo": "yield bruto 7.15% > máximo 6.0%"
+      },
+      {
+        "ticker": "CONY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CRF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "DES",
+        "motivo": "yield bruto 2.53% < mínimo 3.0%"
+      },
+      {
+        "ticker": "DGRS",
+        "motivo": "yield bruto 2.27% < mínimo 3.0%"
+      },
+      {
+        "ticker": "DGRW",
+        "motivo": "yield bruto 1.25% < mínimo 3.0%"
+      },
+      {
+        "ticker": "DHS",
+        "motivo": "volatilidad 12.6% > límite 10.0%"
+      },
+      {
+        "ticker": "DIVO",
+        "motivo": "yield bruto 6.64% > máximo 6.0%"
+      },
+      {
+        "ticker": "DLN",
+        "motivo": "yield bruto 1.82% < mínimo 3.0%"
+      },
+      {
+        "ticker": "DNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "DON",
+        "motivo": "yield bruto 2.49% < mínimo 3.0%"
+      },
+      {
+        "ticker": "DTD",
+        "motivo": "yield bruto 1.91% < mínimo 3.0%"
+      },
+      {
+        "ticker": "ECC",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "EPR",
+        "motivo": "yield bruto 6.13% > máximo 6.0%"
+      },
+      {
+        "ticker": "FEPI",
+        "motivo": "yield bruto 28.21% > máximo 6.0%"
+      },
+      {
+        "ticker": "FPE",
+        "motivo": "yield bruto 6.37% > máximo 6.0%"
+      },
+      {
+        "ticker": "FPEI",
+        "motivo": "yield bruto 6.38% > máximo 6.0%"
+      },
+      {
+        "ticker": "FTHI",
+        "motivo": "yield bruto 9.53% > máximo 6.0%"
+      },
+      {
+        "ticker": "FTQI",
+        "motivo": "yield bruto 11.96% > máximo 6.0%"
+      },
+      {
+        "ticker": "GAIN",
+        "motivo": "yield bruto 6.99% > máximo 6.0%"
+      },
+      {
+        "ticker": "GLAD",
+        "motivo": "yield bruto 11.12% > máximo 6.0%"
+      },
+      {
+        "ticker": "GOF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "GOOD",
+        "motivo": "yield bruto 13.62% > máximo 6.0%"
+      },
+      {
+        "ticker": "GPIQ",
+        "motivo": "yield bruto 10.93% > máximo 6.0%"
+      },
+      {
+        "ticker": "GPIX",
+        "motivo": "yield bruto 8.64% > máximo 6.0%"
+      },
+      {
+        "ticker": "HDV",
+        "motivo": "volatilidad 11.8% > límite 10.0%"
+      },
+      {
+        "ticker": "HRZN",
+        "motivo": "yield bruto 31.95% > máximo 6.0%"
+      },
+      {
+        "ticker": "HYDB",
+        "motivo": "yield bruto 7.39% > máximo 6.0%"
+      },
+      {
+        "ticker": "HYG",
+        "motivo": "yield bruto 6.24% > máximo 6.0%"
+      },
+      {
+        "ticker": "HYLS",
+        "motivo": "yield bruto 6.88% > máximo 6.0%"
+      },
+      {
+        "ticker": "HYSA",
+        "motivo": "yield bruto 6.81% > máximo 6.0%"
+      },
+      {
+        "ticker": "ICLO",
+        "motivo": "MDQS 44.8 < mínimo 45"
+      },
+      {
+        "ticker": "IWMY",
+        "motivo": "yield bruto 36.39% > máximo 6.0%"
+      },
+      {
+        "ticker": "JBBB",
+        "motivo": "yield bruto 6.21% > máximo 6.0%"
+      },
+      {
+        "ticker": "JEPI",
+        "motivo": "yield bruto 8.11% > máximo 6.0%"
+      },
+      {
+        "ticker": "JEPQ",
+        "motivo": "yield bruto 12.70% > máximo 6.0%"
+      },
+      {
+        "ticker": "KBWD",
+        "motivo": "yield bruto 17.01% > máximo 6.0%"
+      },
+      {
+        "ticker": "KBWY",
+        "motivo": "yield bruto 9.25% > máximo 6.0%"
+      },
+      {
+        "ticker": "LTC",
+        "motivo": "volatilidad 19.4% > límite 10.0%"
+      },
+      {
+        "ticker": "MAIN",
+        "motivo": "yield bruto 7.33% > máximo 6.0%"
+      },
+      {
+        "ticker": "MSTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "NVDY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "O",
+        "motivo": "volatilidad 17.3% > límite 10.0%"
+      },
+      {
+        "ticker": "OBIL",
+        "motivo": "MDQS 39.0 < mínimo 45"
+      },
+      {
+        "ticker": "OXLC",
+        "motivo": "yield bruto 59.17% > máximo 6.0%"
+      },
+      {
+        "ticker": "PDI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PDO",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PFF",
+        "motivo": "yield bruto 6.34% > máximo 6.0%"
+      },
+      {
+        "ticker": "PFFA",
+        "motivo": "yield bruto 11.87% > máximo 6.0%"
+      },
+      {
+        "ticker": "PFFD",
+        "motivo": "yield bruto 7.25% > máximo 6.0%"
+      },
+      {
+        "ticker": "PFFV",
+        "motivo": "yield bruto 8.59% > máximo 6.0%"
+      },
+      {
+        "ticker": "PFLT",
+        "motivo": "yield bruto 16.85% > máximo 6.0%"
+      },
+      {
+        "ticker": "PGX",
+        "motivo": "yield bruto 7.20% > máximo 6.0%"
+      },
+      {
+        "ticker": "PSEC",
+        "motivo": "yield bruto 37.01% > máximo 6.0%"
+      },
+      {
+        "ticker": "PTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "QDTE",
+        "motivo": "yield bruto 44.30% > máximo 6.0%"
+      },
+      {
+        "ticker": "QQQI",
+        "motivo": "yield bruto 15.09% > máximo 6.0%"
+      },
+      {
+        "ticker": "QQQY",
+        "motivo": "yield bruto 34.34% > máximo 6.0%"
+      },
+      {
+        "ticker": "QYLD",
+        "motivo": "yield bruto 12.47% > máximo 6.0%"
+      },
+      {
+        "ticker": "RDTE",
+        "motivo": "yield bruto 41.34% > máximo 6.0%"
+      },
+      {
+        "ticker": "RNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RQI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RYLD",
+        "motivo": "yield bruto 12.13% > máximo 6.0%"
+      },
+      {
+        "ticker": "SDIV",
+        "motivo": "yield bruto 10.74% > máximo 6.0%"
+      },
+      {
+        "ticker": "SJNK",
+        "motivo": "yield bruto 7.46% > máximo 6.0%"
+      },
+      {
+        "ticker": "SPHD",
+        "motivo": "volatilidad 13.0% > límite 10.0%"
+      },
+      {
+        "ticker": "SPYI",
+        "motivo": "yield bruto 12.44% > máximo 6.0%"
+      },
+      {
+        "ticker": "SPYT",
+        "motivo": "yield bruto 21.93% > máximo 6.0%"
+      },
+      {
+        "ticker": "SRLN",
+        "motivo": "yield bruto 7.23% > máximo 6.0%"
+      },
+      {
+        "ticker": "STAG",
+        "motivo": "frecuencia no mensual"
+      },
+      {
+        "ticker": "SVOL",
+        "motivo": "yield bruto 22.67% > máximo 6.0%"
+      },
+      {
+        "ticker": "TLT",
+        "motivo": "MDQS 35.6 < mínimo 45"
+      },
+      {
+        "ticker": "TLTW",
+        "motivo": "yield bruto 10.05% > máximo 6.0%"
+      },
+      {
+        "ticker": "TSLY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "TSPY",
+        "motivo": "yield bruto 14.91% > máximo 6.0%"
+      },
+      {
+        "ticker": "ULTY",
+        "motivo": "yield bruto 100.24% > máximo 6.0%"
+      },
+      {
+        "ticker": "UTF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "UTG",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "XDTE",
+        "motivo": "yield bruto 28.98% > máximo 6.0%"
+      },
+      {
+        "ticker": "XYLD",
+        "motivo": "yield bruto 10.78% > máximo 6.0%"
+      },
+      {
+        "ticker": "YMAG",
+        "motivo": "yield bruto 47.63% > máximo 6.0%"
+      },
+      {
+        "ticker": "YMAX",
+        "motivo": "yield bruto 59.39% > máximo 6.0%"
+      },
+      {
+        "ticker": "YQQQ",
+        "motivo": "yield bruto 28.85% > máximo 6.0%"
+      }
+    ]
+  },
+  "B": {
+    "cartera": "B",
+    "nombre": "Equilibrada",
+    "objetivo_rentabilidad": "5%–8% anual",
+    "status": "ok",
+    "metodo": "Selección: top MDQS entre elegibles (disponible BingX, frecuencia mensual o más, yield bruto y vol dentro de reglas). Pesos ∝ MDQS^2 con topes por instrumento y sector; remanente = efectivo.",
+    "reglas": {
+      "yield_bruto_min_pct": 5.0,
+      "yield_bruto_max_pct": 9.0,
+      "mdqs_min": 55,
+      "vol_max_pct": 14.0,
+      "max_peso_instrumento_pct": 15.0,
+      "max_peso_sector_pct": 35.0,
+      "max_peso_sector_excepciones_pct": {
+        "Bonos / Tesorería": 50.0,
+        "Crédito / High Yield": 50.0
+      },
+      "max_posiciones": 12,
+      "obligatorio": []
+    },
+    "pesos": {
+      "DIVO": 0.15,
+      "SJNK": 0.090186,
+      "JBBB": 0.089038,
+      "BKLN": 0.085957,
+      "HYG": 0.083752,
+      "PFFV": 0.119378,
+      "FPEI": 0.115963,
+      "JEPI": 0.114659,
+      "HYDB": 0.076384,
+      "SRLN": 0.074683
+    },
+    "posiciones": [
+      {
+        "ticker": "DIVO",
+        "nombre": "Amplify CWP Enhanced Dividend Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.15,
+        "peso_pct": 15.0,
+        "yield_bruto_pct": 6.64,
+        "yield_neto_pct": 4.09,
+        "mdqs": 72.9,
+        "volatilidad_pct": 11.34,
+        "max_drawdown_pct": 13.72,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 45.1,
+        "proximo_ex_dividendo": "2026-12-27"
+      },
+      {
+        "ticker": "PFFV",
+        "nombre": "Global X Variable Rate Preferred ETF",
+        "tipo": "ETF",
+        "sector": "Preferentes",
+        "peso": 0.119378,
+        "peso_pct": 11.94,
+        "yield_bruto_pct": 8.59,
+        "yield_neto_pct": 5.76,
+        "mdqs": 57.6,
+        "volatilidad_pct": 5.99,
+        "max_drawdown_pct": 18.39,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 20.44,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "FPEI",
+        "nombre": "First Trust Institutional Preferred Securities and Income ETF",
+        "tipo": "ETF",
+        "sector": "Preferentes",
+        "peso": 0.115963,
+        "peso_pct": 11.6,
+        "yield_bruto_pct": 6.38,
+        "yield_neto_pct": 3.62,
+        "mdqs": 56.77,
+        "volatilidad_pct": 3.93,
+        "max_drawdown_pct": 16.3,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 18.295,
+        "proximo_ex_dividendo": "2027-01-07"
+      },
+      {
+        "ticker": "JEPI",
+        "nombre": "JPMorgan Equity Premium Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.114659,
+        "peso_pct": 11.47,
+        "yield_bruto_pct": 8.11,
+        "yield_neto_pct": 5.33,
+        "mdqs": 56.45,
+        "volatilidad_pct": 10.75,
+        "max_drawdown_pct": 13.71,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 56.77,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "SJNK",
+        "nombre": "State Street SPDR Bloomberg Short Term High Yield Bond ETF",
+        "tipo": "ETF",
+        "sector": "Crédito / High Yield",
+        "peso": 0.090186,
+        "peso_pct": 9.02,
+        "yield_bruto_pct": 7.46,
+        "yield_neto_pct": 4.82,
+        "mdqs": 61.11,
+        "volatilidad_pct": 4.11,
+        "max_drawdown_pct": 10.18,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 23.67,
+        "proximo_ex_dividendo": "2027-01-20"
+      },
+      {
+        "ticker": "JBBB",
+        "nombre": "Janus Henderson B-BBB CLO ETF",
+        "tipo": "ETF",
+        "sector": "Crédito / High Yield",
+        "peso": 0.089038,
+        "peso_pct": 8.9,
+        "yield_bruto_pct": 6.21,
+        "yield_neto_pct": 3.88,
+        "mdqs": 60.72,
+        "volatilidad_pct": 3.58,
+        "max_drawdown_pct": 10.79,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 46.55,
+        "proximo_ex_dividendo": "2027-01-21"
+      },
+      {
+        "ticker": "BKLN",
+        "nombre": "Invesco Senior Loan ETF",
+        "tipo": "ETF",
+        "sector": "Crédito / High Yield",
+        "peso": 0.085957,
+        "peso_pct": 8.6,
+        "yield_bruto_pct": 6.47,
+        "yield_neto_pct": 3.88,
+        "mdqs": 59.66,
+        "volatilidad_pct": 3.1,
+        "max_drawdown_pct": 7.31,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 20.47,
+        "proximo_ex_dividendo": "2027-01-18"
+      },
+      {
+        "ticker": "HYG",
+        "nombre": "iShares iBoxx $ High Yield Corporate Bond ETF",
+        "tipo": "ETF",
+        "sector": "Crédito / High Yield",
+        "peso": 0.083752,
+        "peso_pct": 8.38,
+        "yield_bruto_pct": 6.24,
+        "yield_neto_pct": 3.88,
+        "mdqs": 58.89,
+        "volatilidad_pct": 4.68,
+        "max_drawdown_pct": 15.79,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 76.2,
+        "proximo_ex_dividendo": "2027-01-16"
+      },
+      {
+        "ticker": "HYDB",
+        "nombre": "iShares High Yield Systematic Bond ETF",
+        "tipo": "ETF",
+        "sector": "Crédito / High Yield",
+        "peso": 0.076384,
+        "peso_pct": 7.64,
+        "yield_bruto_pct": 7.39,
+        "yield_neto_pct": 4.82,
+        "mdqs": 56.24,
+        "volatilidad_pct": 4.87,
+        "max_drawdown_pct": 14.28,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 43.63,
+        "proximo_ex_dividendo": "2027-01-16"
+      },
+      {
+        "ticker": "SRLN",
+        "nombre": "State Street Blackstone Senior Loan ETF",
+        "tipo": "ETF",
+        "sector": "Crédito / High Yield",
+        "peso": 0.074683,
+        "peso_pct": 7.47,
+        "yield_bruto_pct": 7.23,
+        "yield_neto_pct": 4.36,
+        "mdqs": 55.61,
+        "volatilidad_pct": 3.04,
+        "max_drawdown_pct": 7.93,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 39.91,
+        "proximo_ex_dividendo": "2027-01-20"
+      }
+    ],
+    "num_posiciones": 10,
+    "peso_invertido_pct": 100.0,
+    "efectivo_pct": 0.0,
+    "metricas_esperadas": {
+      "yield_bruto_ponderado_pct": 7.1,
+      "yield_neto_ponderado_pct": 4.46,
+      "mdqs_ponderado_invertido": 60.29,
+      "mdqs_cartera_con_efectivo": 60.29,
+      "volatilidad_media_ponderada_pct": 6.05,
+      "nota": "Volatilidad media ponderada de los componentes; NO es la volatilidad de la cartera (ver optimize.py para correlaciones y riesgo conjunto)."
+    },
+    "sectores_pct": {
+      "Crédito / High Yield": 50.01,
+      "ETF Covered-Call / Opciones": 26.47,
+      "Preferentes": 23.54
+    },
+    "elegibles_count": 10,
+    "elegibles": [
+      "DIVO",
+      "SJNK",
+      "JBBB",
+      "BKLN",
+      "HYG",
+      "PFFV",
+      "FPEI",
+      "JEPI",
+      "HYDB",
+      "SRLN"
+    ],
+    "exclusiones": [
+      {
+        "ticker": "ADC",
+        "motivo": "yield bruto 4.37% < mínimo 5.0%"
+      },
+      {
+        "ticker": "AGNC",
+        "motivo": "yield bruto 17.76% > máximo 9.0%"
+      },
+      {
+        "ticker": "AIPI",
+        "motivo": "yield bruto 40.24% > máximo 9.0%"
+      },
+      {
+        "ticker": "BIL",
+        "motivo": "yield bruto 3.65% < mínimo 5.0%"
+      },
+      {
+        "ticker": "BILS",
+        "motivo": "yield bruto 3.73% < mínimo 5.0%"
+      },
+      {
+        "ticker": "BIV",
+        "motivo": "yield bruto 4.17% < mínimo 5.0%"
+      },
+      {
+        "ticker": "BME",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "BST",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLM",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLOZ",
+        "motivo": "MDQS 54.0 < mínimo 55"
+      },
+      {
+        "ticker": "CONY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CRF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CSHI",
+        "motivo": "MDQS 49.4 < mínimo 55"
+      },
+      {
+        "ticker": "DES",
+        "motivo": "yield bruto 2.53% < mínimo 5.0%"
+      },
+      {
+        "ticker": "DGRS",
+        "motivo": "yield bruto 2.27% < mínimo 5.0%"
+      },
+      {
+        "ticker": "DGRW",
+        "motivo": "yield bruto 1.25% < mínimo 5.0%"
+      },
+      {
+        "ticker": "DHS",
+        "motivo": "yield bruto 3.44% < mínimo 5.0%"
+      },
+      {
+        "ticker": "DLN",
+        "motivo": "yield bruto 1.82% < mínimo 5.0%"
+      },
+      {
+        "ticker": "DNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "DON",
+        "motivo": "yield bruto 2.49% < mínimo 5.0%"
+      },
+      {
+        "ticker": "DTD",
+        "motivo": "yield bruto 1.91% < mínimo 5.0%"
+      },
+      {
+        "ticker": "ECC",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "EPR",
+        "motivo": "volatilidad 21.6% > límite 14.0%"
+      },
+      {
+        "ticker": "FEPI",
+        "motivo": "yield bruto 28.21% > máximo 9.0%"
+      },
+      {
+        "ticker": "FLRN",
+        "motivo": "yield bruto 4.25% < mínimo 5.0%"
+      },
+      {
+        "ticker": "FPE",
+        "motivo": "MDQS 48.1 < mínimo 55"
+      },
+      {
+        "ticker": "FTHI",
+        "motivo": "yield bruto 9.53% > máximo 9.0%"
+      },
+      {
+        "ticker": "FTQI",
+        "motivo": "yield bruto 11.96% > máximo 9.0%"
+      },
+      {
+        "ticker": "GAIN",
+        "motivo": "MDQS 42.4 < mínimo 55"
+      },
+      {
+        "ticker": "GLAD",
+        "motivo": "yield bruto 11.12% > máximo 9.0%"
+      },
+      {
+        "ticker": "GOF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "GOOD",
+        "motivo": "yield bruto 13.62% > máximo 9.0%"
+      },
+      {
+        "ticker": "GPIQ",
+        "motivo": "yield bruto 10.93% > máximo 9.0%"
+      },
+      {
+        "ticker": "GPIX",
+        "motivo": "volatilidad 14.4% > límite 14.0%"
+      },
+      {
+        "ticker": "HDV",
+        "motivo": "yield bruto 3.03% < mínimo 5.0%"
+      },
+      {
+        "ticker": "HRZN",
+        "motivo": "yield bruto 31.95% > máximo 9.0%"
+      },
+      {
+        "ticker": "HYLS",
+        "motivo": "MDQS 47.1 < mínimo 55"
+      },
+      {
+        "ticker": "HYSA",
+        "motivo": "MDQS 48.9 < mínimo 55"
+      },
+      {
+        "ticker": "ICLO",
+        "motivo": "MDQS 44.8 < mínimo 55"
+      },
+      {
+        "ticker": "ICSH",
+        "motivo": "yield bruto 4.13% < mínimo 5.0%"
+      },
+      {
+        "ticker": "IEF",
+        "motivo": "yield bruto 4.14% < mínimo 5.0%"
+      },
+      {
+        "ticker": "IWMY",
+        "motivo": "yield bruto 36.39% > máximo 9.0%"
+      },
+      {
+        "ticker": "JAAA",
+        "motivo": "yield bruto 4.80% < mínimo 5.0%"
+      },
+      {
+        "ticker": "JEPQ",
+        "motivo": "yield bruto 12.70% > máximo 9.0%"
+      },
+      {
+        "ticker": "JPST",
+        "motivo": "yield bruto 4.31% < mínimo 5.0%"
+      },
+      {
+        "ticker": "KBWD",
+        "motivo": "yield bruto 17.01% > máximo 9.0%"
+      },
+      {
+        "ticker": "KBWY",
+        "motivo": "yield bruto 9.25% > máximo 9.0%"
+      },
+      {
+        "ticker": "LQD",
+        "motivo": "yield bruto 4.95% < mínimo 5.0%"
+      },
+      {
+        "ticker": "LTC",
+        "motivo": "volatilidad 19.4% > límite 14.0%"
+      },
+      {
+        "ticker": "MAIN",
+        "motivo": "volatilidad 21.4% > límite 14.0%"
+      },
+      {
+        "ticker": "MINT",
+        "motivo": "yield bruto 4.03% < mínimo 5.0%"
+      },
+      {
+        "ticker": "MSTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "NVDY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "O",
+        "motivo": "volatilidad 17.3% > límite 14.0%"
+      },
+      {
+        "ticker": "OBIL",
+        "motivo": "yield bruto 3.80% < mínimo 5.0%"
+      },
+      {
+        "ticker": "OXLC",
+        "motivo": "yield bruto 59.17% > máximo 9.0%"
+      },
+      {
+        "ticker": "PDI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PDO",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PFF",
+        "motivo": "MDQS 41.1 < mínimo 55"
+      },
+      {
+        "ticker": "PFFA",
+        "motivo": "yield bruto 11.87% > máximo 9.0%"
+      },
+      {
+        "ticker": "PFFD",
+        "motivo": "MDQS 45.5 < mínimo 55"
+      },
+      {
+        "ticker": "PFLT",
+        "motivo": "yield bruto 16.85% > máximo 9.0%"
+      },
+      {
+        "ticker": "PGX",
+        "motivo": "MDQS 40.5 < mínimo 55"
+      },
+      {
+        "ticker": "PSEC",
+        "motivo": "yield bruto 37.01% > máximo 9.0%"
+      },
+      {
+        "ticker": "PTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PULS",
+        "motivo": "yield bruto 4.35% < mínimo 5.0%"
+      },
+      {
+        "ticker": "QDTE",
+        "motivo": "yield bruto 44.30% > máximo 9.0%"
+      },
+      {
+        "ticker": "QQQI",
+        "motivo": "yield bruto 15.09% > máximo 9.0%"
+      },
+      {
+        "ticker": "QQQY",
+        "motivo": "yield bruto 34.34% > máximo 9.0%"
+      },
+      {
+        "ticker": "QYLD",
+        "motivo": "yield bruto 12.47% > máximo 9.0%"
+      },
+      {
+        "ticker": "RDTE",
+        "motivo": "yield bruto 41.34% > máximo 9.0%"
+      },
+      {
+        "ticker": "RNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RQI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RYLD",
+        "motivo": "yield bruto 12.13% > máximo 9.0%"
+      },
+      {
+        "ticker": "SDIV",
+        "motivo": "yield bruto 10.74% > máximo 9.0%"
+      },
+      {
+        "ticker": "SGOV",
+        "motivo": "yield bruto 3.66% < mínimo 5.0%"
+      },
+      {
+        "ticker": "SHV",
+        "motivo": "yield bruto 3.67% < mínimo 5.0%"
+      },
+      {
+        "ticker": "SHY",
+        "motivo": "yield bruto 3.64% < mínimo 5.0%"
+      },
+      {
+        "ticker": "SPHD",
+        "motivo": "yield bruto 4.82% < mínimo 5.0%"
+      },
+      {
+        "ticker": "SPYI",
+        "motivo": "yield bruto 12.44% > máximo 9.0%"
+      },
+      {
+        "ticker": "SPYT",
+        "motivo": "yield bruto 21.93% > máximo 9.0%"
+      },
+      {
+        "ticker": "STAG",
+        "motivo": "frecuencia no mensual"
+      },
+      {
+        "ticker": "SVOL",
+        "motivo": "yield bruto 22.67% > máximo 9.0%"
+      },
+      {
+        "ticker": "TBIL",
+        "motivo": "yield bruto 3.68% < mínimo 5.0%"
+      },
+      {
+        "ticker": "TLT",
+        "motivo": "yield bruto 4.88% < mínimo 5.0%"
+      },
+      {
+        "ticker": "TLTW",
+        "motivo": "yield bruto 10.05% > máximo 9.0%"
+      },
+      {
+        "ticker": "TSLY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "TSPY",
+        "motivo": "yield bruto 14.91% > máximo 9.0%"
+      },
+      {
+        "ticker": "ULTY",
+        "motivo": "yield bruto 100.24% > máximo 9.0%"
+      },
+      {
+        "ticker": "USFR",
+        "motivo": "yield bruto 3.72% < mínimo 5.0%"
+      },
+      {
+        "ticker": "UTF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "UTG",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "VGSH",
+        "motivo": "yield bruto 3.47% < mínimo 5.0%"
+      },
+      {
+        "ticker": "VUSB",
+        "motivo": "yield bruto 3.94% < mínimo 5.0%"
+      },
+      {
+        "ticker": "XDTE",
+        "motivo": "yield bruto 28.98% > máximo 9.0%"
+      },
+      {
+        "ticker": "XYLD",
+        "motivo": "yield bruto 10.78% > máximo 9.0%"
+      },
+      {
+        "ticker": "YMAG",
+        "motivo": "yield bruto 47.63% > máximo 9.0%"
+      },
+      {
+        "ticker": "YMAX",
+        "motivo": "yield bruto 59.39% > máximo 9.0%"
+      },
+      {
+        "ticker": "YQQQ",
+        "motivo": "yield bruto 28.85% > máximo 9.0%"
+      }
+    ]
+  },
+  "C": {
+    "cartera": "C",
+    "nombre": "Alto dividendo",
+    "objetivo_rentabilidad": "8%–12% anual",
+    "status": "ok",
+    "metodo": "Selección: top MDQS entre elegibles (disponible BingX, frecuencia mensual o más, yield bruto y vol dentro de reglas). Pesos ∝ MDQS^2 con topes por instrumento y sector; remanente = efectivo.",
+    "reglas": {
+      "yield_bruto_min_pct": 8.0,
+      "yield_bruto_max_pct": 13.0,
+      "mdqs_min": 55,
+      "vol_max_pct": 20.0,
+      "max_peso_instrumento_pct": 18.0,
+      "max_peso_sector_pct": 40.0,
+      "max_peso_sector_excepciones_pct": {
+        "ETF Covered-Call / Opciones": 80.0
+      },
+      "max_posiciones": 8,
+      "obligatorio": []
+    },
+    "pesos": {
+      "JEPQ": 0.143429,
+      "SPYI": 0.136427,
+      "FTQI": 0.1187,
+      "GPIQ": 0.115395,
+      "GPIX": 0.114208,
+      "FTHI": 0.113631,
+      "PFFV": 0.18,
+      "JEPI": 0.05821
+    },
+    "posiciones": [
+      {
+        "ticker": "PFFV",
+        "nombre": "Global X Variable Rate Preferred ETF",
+        "tipo": "ETF",
+        "sector": "Preferentes",
+        "peso": 0.18,
+        "peso_pct": 18.0,
+        "yield_bruto_pct": 8.59,
+        "yield_neto_pct": 5.76,
+        "mdqs": 57.6,
+        "volatilidad_pct": 5.99,
+        "max_drawdown_pct": 18.39,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 20.44,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "JEPQ",
+        "nombre": "JPMorgan Nasdaq Equity Premium Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.143429,
+        "peso_pct": 14.34,
+        "yield_bruto_pct": 12.7,
+        "yield_neto_pct": 8.54,
+        "mdqs": 88.61,
+        "volatilidad_pct": 17.43,
+        "max_drawdown_pct": 20.07,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 55.4,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "SPYI",
+        "nombre": "Neos S&P 500(R) High Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.136427,
+        "peso_pct": 13.64,
+        "yield_bruto_pct": 12.44,
+        "yield_neto_pct": 8.03,
+        "mdqs": 86.42,
+        "volatilidad_pct": 13.55,
+        "max_drawdown_pct": 16.47,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 50.78,
+        "proximo_ex_dividendo": "2027-01-13"
+      },
+      {
+        "ticker": "FTQI",
+        "nombre": "First Trust Nasdaq BuyWrite Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.1187,
+        "peso_pct": 11.87,
+        "yield_bruto_pct": 11.96,
+        "yield_neto_pct": 7.62,
+        "mdqs": 80.61,
+        "volatilidad_pct": 15.04,
+        "max_drawdown_pct": 19.42,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 21.29,
+        "proximo_ex_dividendo": "2027-01-07"
+      },
+      {
+        "ticker": "GPIQ",
+        "nombre": "Goldman Sachs Nasdaq-100 Premiu",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.115395,
+        "peso_pct": 11.54,
+        "yield_bruto_pct": 10.93,
+        "yield_neto_pct": 7.36,
+        "mdqs": 79.48,
+        "volatilidad_pct": 19.52,
+        "max_drawdown_pct": 21.06,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 52.6,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "GPIX",
+        "nombre": "Goldman Sachs S&P 500 Premium Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.114208,
+        "peso_pct": 11.42,
+        "yield_bruto_pct": 8.64,
+        "yield_neto_pct": 5.76,
+        "mdqs": 79.07,
+        "volatilidad_pct": 14.38,
+        "max_drawdown_pct": 17.5,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 53.29,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "FTHI",
+        "nombre": "First Trust BuyWrite Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.113631,
+        "peso_pct": 11.36,
+        "yield_bruto_pct": 9.53,
+        "yield_neto_pct": 5.92,
+        "mdqs": 78.87,
+        "volatilidad_pct": 12.22,
+        "max_drawdown_pct": 16.72,
+        "riesgo_nivel": "Bajo",
+        "frecuencia": "mensual",
+        "precio": 22.17,
+        "proximo_ex_dividendo": "2027-01-07"
+      },
+      {
+        "ticker": "JEPI",
+        "nombre": "JPMorgan Equity Premium Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.05821,
+        "peso_pct": 5.82,
+        "yield_bruto_pct": 8.11,
+        "yield_neto_pct": 5.33,
+        "mdqs": 56.45,
+        "volatilidad_pct": 10.75,
+        "max_drawdown_pct": 13.71,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 56.77,
+        "proximo_ex_dividendo": "2026-12-31"
+      }
+    ],
+    "num_posiciones": 8,
+    "peso_invertido_pct": 98.0,
+    "efectivo_pct": 2.0,
+    "metricas_esperadas": {
+      "yield_bruto_ponderado_pct": 10.29,
+      "yield_neto_ponderado_pct": 6.75,
+      "mdqs_ponderado_invertido": 76.41,
+      "mdqs_cartera_con_efectivo": 74.89,
+      "volatilidad_media_ponderada_pct": 13.12,
+      "nota": "Volatilidad media ponderada de los componentes; NO es la volatilidad de la cartera (ver optimize.py para correlaciones y riesgo conjunto)."
+    },
+    "sectores_pct": {
+      "ETF Covered-Call / Opciones": 79.99,
+      "Preferentes": 18.0
+    },
+    "elegibles_count": 8,
+    "elegibles": [
+      "JEPQ",
+      "SPYI",
+      "FTQI",
+      "GPIQ",
+      "GPIX",
+      "FTHI",
+      "PFFV",
+      "JEPI"
+    ],
+    "exclusiones": [
+      {
+        "ticker": "ADC",
+        "motivo": "yield bruto 4.37% < mínimo 8.0%"
+      },
+      {
+        "ticker": "AGNC",
+        "motivo": "yield bruto 17.76% > máximo 13.0%"
+      },
+      {
+        "ticker": "AIPI",
+        "motivo": "yield bruto 40.24% > máximo 13.0%"
+      },
+      {
+        "ticker": "BIL",
+        "motivo": "yield bruto 3.65% < mínimo 8.0%"
+      },
+      {
+        "ticker": "BILS",
+        "motivo": "yield bruto 3.73% < mínimo 8.0%"
+      },
+      {
+        "ticker": "BIV",
+        "motivo": "yield bruto 4.17% < mínimo 8.0%"
+      },
+      {
+        "ticker": "BKLN",
+        "motivo": "yield bruto 6.47% < mínimo 8.0%"
+      },
+      {
+        "ticker": "BME",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "BST",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLM",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLOZ",
+        "motivo": "yield bruto 7.15% < mínimo 8.0%"
+      },
+      {
+        "ticker": "CONY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CRF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CSHI",
+        "motivo": "yield bruto 5.27% < mínimo 8.0%"
+      },
+      {
+        "ticker": "DES",
+        "motivo": "yield bruto 2.53% < mínimo 8.0%"
+      },
+      {
+        "ticker": "DGRS",
+        "motivo": "yield bruto 2.27% < mínimo 8.0%"
+      },
+      {
+        "ticker": "DGRW",
+        "motivo": "yield bruto 1.25% < mínimo 8.0%"
+      },
+      {
+        "ticker": "DHS",
+        "motivo": "yield bruto 3.44% < mínimo 8.0%"
+      },
+      {
+        "ticker": "DIVO",
+        "motivo": "yield bruto 6.64% < mínimo 8.0%"
+      },
+      {
+        "ticker": "DLN",
+        "motivo": "yield bruto 1.82% < mínimo 8.0%"
+      },
+      {
+        "ticker": "DNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "DON",
+        "motivo": "yield bruto 2.49% < mínimo 8.0%"
+      },
+      {
+        "ticker": "DTD",
+        "motivo": "yield bruto 1.91% < mínimo 8.0%"
+      },
+      {
+        "ticker": "ECC",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "EPR",
+        "motivo": "yield bruto 6.13% < mínimo 8.0%"
+      },
+      {
+        "ticker": "FEPI",
+        "motivo": "yield bruto 28.21% > máximo 13.0%"
+      },
+      {
+        "ticker": "FLRN",
+        "motivo": "yield bruto 4.25% < mínimo 8.0%"
+      },
+      {
+        "ticker": "FPE",
+        "motivo": "yield bruto 6.37% < mínimo 8.0%"
+      },
+      {
+        "ticker": "FPEI",
+        "motivo": "yield bruto 6.38% < mínimo 8.0%"
+      },
+      {
+        "ticker": "GAIN",
+        "motivo": "yield bruto 6.99% < mínimo 8.0%"
+      },
+      {
+        "ticker": "GLAD",
+        "motivo": "MDQS 33.3 < mínimo 55"
+      },
+      {
+        "ticker": "GOF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "GOOD",
+        "motivo": "yield bruto 13.62% > máximo 13.0%"
+      },
+      {
+        "ticker": "HDV",
+        "motivo": "yield bruto 3.03% < mínimo 8.0%"
+      },
+      {
+        "ticker": "HRZN",
+        "motivo": "yield bruto 31.95% > máximo 13.0%"
+      },
+      {
+        "ticker": "HYDB",
+        "motivo": "yield bruto 7.39% < mínimo 8.0%"
+      },
+      {
+        "ticker": "HYG",
+        "motivo": "yield bruto 6.24% < mínimo 8.0%"
+      },
+      {
+        "ticker": "HYLS",
+        "motivo": "yield bruto 6.88% < mínimo 8.0%"
+      },
+      {
+        "ticker": "HYSA",
+        "motivo": "yield bruto 6.81% < mínimo 8.0%"
+      },
+      {
+        "ticker": "ICLO",
+        "motivo": "yield bruto 5.22% < mínimo 8.0%"
+      },
+      {
+        "ticker": "ICSH",
+        "motivo": "yield bruto 4.13% < mínimo 8.0%"
+      },
+      {
+        "ticker": "IEF",
+        "motivo": "yield bruto 4.14% < mínimo 8.0%"
+      },
+      {
+        "ticker": "IWMY",
+        "motivo": "yield bruto 36.39% > máximo 13.0%"
+      },
+      {
+        "ticker": "JAAA",
+        "motivo": "yield bruto 4.80% < mínimo 8.0%"
+      },
+      {
+        "ticker": "JBBB",
+        "motivo": "yield bruto 6.21% < mínimo 8.0%"
+      },
+      {
+        "ticker": "JPST",
+        "motivo": "yield bruto 4.31% < mínimo 8.0%"
+      },
+      {
+        "ticker": "KBWD",
+        "motivo": "yield bruto 17.01% > máximo 13.0%"
+      },
+      {
+        "ticker": "KBWY",
+        "motivo": "MDQS 32.6 < mínimo 55"
+      },
+      {
+        "ticker": "LQD",
+        "motivo": "yield bruto 4.95% < mínimo 8.0%"
+      },
+      {
+        "ticker": "LTC",
+        "motivo": "yield bruto 5.13% < mínimo 8.0%"
+      },
+      {
+        "ticker": "MAIN",
+        "motivo": "yield bruto 7.33% < mínimo 8.0%"
+      },
+      {
+        "ticker": "MINT",
+        "motivo": "yield bruto 4.03% < mínimo 8.0%"
+      },
+      {
+        "ticker": "MSTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "NVDY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "O",
+        "motivo": "yield bruto 5.51% < mínimo 8.0%"
+      },
+      {
+        "ticker": "OBIL",
+        "motivo": "yield bruto 3.80% < mínimo 8.0%"
+      },
+      {
+        "ticker": "OXLC",
+        "motivo": "yield bruto 59.17% > máximo 13.0%"
+      },
+      {
+        "ticker": "PDI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PDO",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PFF",
+        "motivo": "yield bruto 6.34% < mínimo 8.0%"
+      },
+      {
+        "ticker": "PFFA",
+        "motivo": "MDQS 45.8 < mínimo 55"
+      },
+      {
+        "ticker": "PFFD",
+        "motivo": "yield bruto 7.25% < mínimo 8.0%"
+      },
+      {
+        "ticker": "PFLT",
+        "motivo": "yield bruto 16.85% > máximo 13.0%"
+      },
+      {
+        "ticker": "PGX",
+        "motivo": "yield bruto 7.20% < mínimo 8.0%"
+      },
+      {
+        "ticker": "PSEC",
+        "motivo": "yield bruto 37.01% > máximo 13.0%"
+      },
+      {
+        "ticker": "PTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PULS",
+        "motivo": "yield bruto 4.35% < mínimo 8.0%"
+      },
+      {
+        "ticker": "QDTE",
+        "motivo": "yield bruto 44.30% > máximo 13.0%"
+      },
+      {
+        "ticker": "QQQI",
+        "motivo": "yield bruto 15.09% > máximo 13.0%"
+      },
+      {
+        "ticker": "QQQY",
+        "motivo": "yield bruto 34.34% > máximo 13.0%"
+      },
+      {
+        "ticker": "QYLD",
+        "motivo": "MDQS 45.0 < mínimo 55"
+      },
+      {
+        "ticker": "RDTE",
+        "motivo": "yield bruto 41.34% > máximo 13.0%"
+      },
+      {
+        "ticker": "RNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RQI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RYLD",
+        "motivo": "MDQS 30.6 < mínimo 55"
+      },
+      {
+        "ticker": "SDIV",
+        "motivo": "MDQS 18.7 < mínimo 55"
+      },
+      {
+        "ticker": "SGOV",
+        "motivo": "yield bruto 3.66% < mínimo 8.0%"
+      },
+      {
+        "ticker": "SHV",
+        "motivo": "yield bruto 3.67% < mínimo 8.0%"
+      },
+      {
+        "ticker": "SHY",
+        "motivo": "yield bruto 3.64% < mínimo 8.0%"
+      },
+      {
+        "ticker": "SJNK",
+        "motivo": "yield bruto 7.46% < mínimo 8.0%"
+      },
+      {
+        "ticker": "SPHD",
+        "motivo": "yield bruto 4.82% < mínimo 8.0%"
+      },
+      {
+        "ticker": "SPYT",
+        "motivo": "yield bruto 21.93% > máximo 13.0%"
+      },
+      {
+        "ticker": "SRLN",
+        "motivo": "yield bruto 7.23% < mínimo 8.0%"
+      },
+      {
+        "ticker": "STAG",
+        "motivo": "frecuencia no mensual"
+      },
+      {
+        "ticker": "SVOL",
+        "motivo": "yield bruto 22.67% > máximo 13.0%"
+      },
+      {
+        "ticker": "TBIL",
+        "motivo": "yield bruto 3.68% < mínimo 8.0%"
+      },
+      {
+        "ticker": "TLT",
+        "motivo": "yield bruto 4.88% < mínimo 8.0%"
+      },
+      {
+        "ticker": "TLTW",
+        "motivo": "MDQS 33.3 < mínimo 55"
+      },
+      {
+        "ticker": "TSLY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "TSPY",
+        "motivo": "yield bruto 14.91% > máximo 13.0%"
+      },
+      {
+        "ticker": "ULTY",
+        "motivo": "yield bruto 100.24% > máximo 13.0%"
+      },
+      {
+        "ticker": "USFR",
+        "motivo": "yield bruto 3.72% < mínimo 8.0%"
+      },
+      {
+        "ticker": "UTF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "UTG",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "VGSH",
+        "motivo": "yield bruto 3.47% < mínimo 8.0%"
+      },
+      {
+        "ticker": "VUSB",
+        "motivo": "yield bruto 3.94% < mínimo 8.0%"
+      },
+      {
+        "ticker": "XDTE",
+        "motivo": "yield bruto 28.98% > máximo 13.0%"
+      },
+      {
+        "ticker": "XYLD",
+        "motivo": "MDQS 47.8 < mínimo 55"
+      },
+      {
+        "ticker": "YMAG",
+        "motivo": "yield bruto 47.63% > máximo 13.0%"
+      },
+      {
+        "ticker": "YMAX",
+        "motivo": "yield bruto 59.39% > máximo 13.0%"
+      },
+      {
+        "ticker": "YQQQ",
+        "motivo": "yield bruto 28.85% > máximo 13.0%"
+      }
+    ]
+  },
+  "D": {
+    "cartera": "D",
+    "nombre": "Agresiva",
+    "objetivo_rentabilidad": "12%–20% anual",
+    "status": "ok",
+    "metodo": "Selección: top MDQS entre elegibles (disponible BingX, frecuencia mensual o más, yield bruto y vol dentro de reglas). Pesos ∝ MDQS^2 con topes por instrumento y sector; remanente = efectivo.",
+    "reglas": {
+      "yield_bruto_min_pct": 12.0,
+      "yield_bruto_max_pct": 22.0,
+      "mdqs_min": 40,
+      "vol_max_pct": null,
+      "max_peso_instrumento_pct": 16.0,
+      "max_peso_sector_pct": 35.0,
+      "max_peso_sector_excepciones_pct": {
+        "ETF Covered-Call / Opciones": 100.0
+      },
+      "max_posiciones": 10,
+      "obligatorio": []
+    },
+    "pesos": {
+      "JEPQ": 0.16,
+      "SPYI": 0.16,
+      "QQQI": 0.16,
+      "TSPY": 0.16,
+      "SPYT": 0.16,
+      "QYLD": 0.16
+    },
+    "posiciones": [
+      {
+        "ticker": "JEPQ",
+        "nombre": "JPMorgan Nasdaq Equity Premium Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.16,
+        "peso_pct": 16.0,
+        "yield_bruto_pct": 12.7,
+        "yield_neto_pct": 8.54,
+        "mdqs": 88.61,
+        "volatilidad_pct": 17.43,
+        "max_drawdown_pct": 20.07,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 55.4,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "SPYI",
+        "nombre": "Neos S&P 500(R) High Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.16,
+        "peso_pct": 16.0,
+        "yield_bruto_pct": 12.44,
+        "yield_neto_pct": 8.03,
+        "mdqs": 86.42,
+        "volatilidad_pct": 13.55,
+        "max_drawdown_pct": 16.47,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 50.78,
+        "proximo_ex_dividendo": "2027-01-13"
+      },
+      {
+        "ticker": "QQQI",
+        "nombre": "NEOS NASDAQ-100(R) High Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.16,
+        "peso_pct": 16.0,
+        "yield_bruto_pct": 15.09,
+        "yield_neto_pct": 9.88,
+        "mdqs": 65.88,
+        "volatilidad_pct": 18.9,
+        "max_drawdown_pct": 20.0,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 50.27,
+        "proximo_ex_dividendo": "2027-01-13"
+      },
+      {
+        "ticker": "TSPY",
+        "nombre": "TappAlpha SPY Growth & Daily Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.16,
+        "peso_pct": 16.0,
+        "yield_bruto_pct": 14.91,
+        "yield_neto_pct": 9.76,
+        "mdqs": 54.39,
+        "volatilidad_pct": 16.4,
+        "max_drawdown_pct": 18.02,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 23.77,
+        "proximo_ex_dividendo": "2026-12-29"
+      },
+      {
+        "ticker": "SPYT",
+        "nombre": "Defiance S&P 500 Target Income ",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.16,
+        "peso_pct": 16.0,
+        "yield_bruto_pct": 21.93,
+        "yield_neto_pct": 14.43,
+        "mdqs": 46.51,
+        "volatilidad_pct": 15.14,
+        "max_drawdown_pct": 18.24,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 15.75,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "QYLD",
+        "nombre": "Global X NASDAQ 100 Covered Call ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.16,
+        "peso_pct": 16.0,
+        "yield_bruto_pct": 12.47,
+        "yield_neto_pct": 8.13,
+        "mdqs": 45.01,
+        "volatilidad_pct": 14.89,
+        "max_drawdown_pct": 24.41,
+        "riesgo_nivel": "Alto",
+        "frecuencia": "mensual",
+        "precio": 17.02,
+        "proximo_ex_dividendo": "2027-01-18"
+      }
+    ],
+    "num_posiciones": 6,
+    "peso_invertido_pct": 96.0,
+    "efectivo_pct": 4.0,
+    "metricas_esperadas": {
+      "yield_bruto_ponderado_pct": 14.33,
+      "yield_neto_ponderado_pct": 9.4,
+      "mdqs_ponderado_invertido": 64.47,
+      "mdqs_cartera_con_efectivo": 61.89,
+      "volatilidad_media_ponderada_pct": 15.41,
+      "nota": "Volatilidad media ponderada de los componentes; NO es la volatilidad de la cartera (ver optimize.py para correlaciones y riesgo conjunto)."
+    },
+    "sectores_pct": {
+      "ETF Covered-Call / Opciones": 96.0
+    },
+    "elegibles_count": 6,
+    "elegibles": [
+      "JEPQ",
+      "SPYI",
+      "QQQI",
+      "TSPY",
+      "SPYT",
+      "QYLD"
+    ],
+    "exclusiones": [
+      {
+        "ticker": "ADC",
+        "motivo": "yield bruto 4.37% < mínimo 12.0%"
+      },
+      {
+        "ticker": "AGNC",
+        "motivo": "MDQS 23.2 < mínimo 40"
+      },
+      {
+        "ticker": "AIPI",
+        "motivo": "yield bruto 40.24% > máximo 22.0%"
+      },
+      {
+        "ticker": "BIL",
+        "motivo": "yield bruto 3.65% < mínimo 12.0%"
+      },
+      {
+        "ticker": "BILS",
+        "motivo": "yield bruto 3.73% < mínimo 12.0%"
+      },
+      {
+        "ticker": "BIV",
+        "motivo": "yield bruto 4.17% < mínimo 12.0%"
+      },
+      {
+        "ticker": "BKLN",
+        "motivo": "yield bruto 6.47% < mínimo 12.0%"
+      },
+      {
+        "ticker": "BME",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "BST",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLM",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLOZ",
+        "motivo": "yield bruto 7.15% < mínimo 12.0%"
+      },
+      {
+        "ticker": "CONY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CRF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CSHI",
+        "motivo": "yield bruto 5.27% < mínimo 12.0%"
+      },
+      {
+        "ticker": "DES",
+        "motivo": "yield bruto 2.53% < mínimo 12.0%"
+      },
+      {
+        "ticker": "DGRS",
+        "motivo": "yield bruto 2.27% < mínimo 12.0%"
+      },
+      {
+        "ticker": "DGRW",
+        "motivo": "yield bruto 1.25% < mínimo 12.0%"
+      },
+      {
+        "ticker": "DHS",
+        "motivo": "yield bruto 3.44% < mínimo 12.0%"
+      },
+      {
+        "ticker": "DIVO",
+        "motivo": "yield bruto 6.64% < mínimo 12.0%"
+      },
+      {
+        "ticker": "DLN",
+        "motivo": "yield bruto 1.82% < mínimo 12.0%"
+      },
+      {
+        "ticker": "DNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "DON",
+        "motivo": "yield bruto 2.49% < mínimo 12.0%"
+      },
+      {
+        "ticker": "DTD",
+        "motivo": "yield bruto 1.91% < mínimo 12.0%"
+      },
+      {
+        "ticker": "ECC",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "EPR",
+        "motivo": "yield bruto 6.13% < mínimo 12.0%"
+      },
+      {
+        "ticker": "FEPI",
+        "motivo": "yield bruto 28.21% > máximo 22.0%"
+      },
+      {
+        "ticker": "FLRN",
+        "motivo": "yield bruto 4.25% < mínimo 12.0%"
+      },
+      {
+        "ticker": "FPE",
+        "motivo": "yield bruto 6.37% < mínimo 12.0%"
+      },
+      {
+        "ticker": "FPEI",
+        "motivo": "yield bruto 6.38% < mínimo 12.0%"
+      },
+      {
+        "ticker": "FTHI",
+        "motivo": "yield bruto 9.53% < mínimo 12.0%"
+      },
+      {
+        "ticker": "FTQI",
+        "motivo": "yield bruto 11.96% < mínimo 12.0%"
+      },
+      {
+        "ticker": "GAIN",
+        "motivo": "yield bruto 6.99% < mínimo 12.0%"
+      },
+      {
+        "ticker": "GLAD",
+        "motivo": "yield bruto 11.12% < mínimo 12.0%"
+      },
+      {
+        "ticker": "GOF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "GOOD",
+        "motivo": "MDQS 18.1 < mínimo 40"
+      },
+      {
+        "ticker": "GPIQ",
+        "motivo": "yield bruto 10.93% < mínimo 12.0%"
+      },
+      {
+        "ticker": "GPIX",
+        "motivo": "yield bruto 8.64% < mínimo 12.0%"
+      },
+      {
+        "ticker": "HDV",
+        "motivo": "yield bruto 3.03% < mínimo 12.0%"
+      },
+      {
+        "ticker": "HRZN",
+        "motivo": "yield bruto 31.95% > máximo 22.0%"
+      },
+      {
+        "ticker": "HYDB",
+        "motivo": "yield bruto 7.39% < mínimo 12.0%"
+      },
+      {
+        "ticker": "HYG",
+        "motivo": "yield bruto 6.24% < mínimo 12.0%"
+      },
+      {
+        "ticker": "HYLS",
+        "motivo": "yield bruto 6.88% < mínimo 12.0%"
+      },
+      {
+        "ticker": "HYSA",
+        "motivo": "yield bruto 6.81% < mínimo 12.0%"
+      },
+      {
+        "ticker": "ICLO",
+        "motivo": "yield bruto 5.22% < mínimo 12.0%"
+      },
+      {
+        "ticker": "ICSH",
+        "motivo": "yield bruto 4.13% < mínimo 12.0%"
+      },
+      {
+        "ticker": "IEF",
+        "motivo": "yield bruto 4.14% < mínimo 12.0%"
+      },
+      {
+        "ticker": "IWMY",
+        "motivo": "yield bruto 36.39% > máximo 22.0%"
+      },
+      {
+        "ticker": "JAAA",
+        "motivo": "yield bruto 4.80% < mínimo 12.0%"
+      },
+      {
+        "ticker": "JBBB",
+        "motivo": "yield bruto 6.21% < mínimo 12.0%"
+      },
+      {
+        "ticker": "JEPI",
+        "motivo": "yield bruto 8.11% < mínimo 12.0%"
+      },
+      {
+        "ticker": "JPST",
+        "motivo": "yield bruto 4.31% < mínimo 12.0%"
+      },
+      {
+        "ticker": "KBWD",
+        "motivo": "MDQS 26.7 < mínimo 40"
+      },
+      {
+        "ticker": "KBWY",
+        "motivo": "yield bruto 9.25% < mínimo 12.0%"
+      },
+      {
+        "ticker": "LQD",
+        "motivo": "yield bruto 4.95% < mínimo 12.0%"
+      },
+      {
+        "ticker": "LTC",
+        "motivo": "yield bruto 5.13% < mínimo 12.0%"
+      },
+      {
+        "ticker": "MAIN",
+        "motivo": "yield bruto 7.33% < mínimo 12.0%"
+      },
+      {
+        "ticker": "MINT",
+        "motivo": "yield bruto 4.03% < mínimo 12.0%"
+      },
+      {
+        "ticker": "MSTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "NVDY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "O",
+        "motivo": "yield bruto 5.51% < mínimo 12.0%"
+      },
+      {
+        "ticker": "OBIL",
+        "motivo": "yield bruto 3.80% < mínimo 12.0%"
+      },
+      {
+        "ticker": "OXLC",
+        "motivo": "yield bruto 59.17% > máximo 22.0%"
+      },
+      {
+        "ticker": "PDI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PDO",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PFF",
+        "motivo": "yield bruto 6.34% < mínimo 12.0%"
+      },
+      {
+        "ticker": "PFFA",
+        "motivo": "yield bruto 11.87% < mínimo 12.0%"
+      },
+      {
+        "ticker": "PFFD",
+        "motivo": "yield bruto 7.25% < mínimo 12.0%"
+      },
+      {
+        "ticker": "PFFV",
+        "motivo": "yield bruto 8.59% < mínimo 12.0%"
+      },
+      {
+        "ticker": "PFLT",
+        "motivo": "MDQS 34.2 < mínimo 40"
+      },
+      {
+        "ticker": "PGX",
+        "motivo": "yield bruto 7.20% < mínimo 12.0%"
+      },
+      {
+        "ticker": "PSEC",
+        "motivo": "yield bruto 37.01% > máximo 22.0%"
+      },
+      {
+        "ticker": "PTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PULS",
+        "motivo": "yield bruto 4.35% < mínimo 12.0%"
+      },
+      {
+        "ticker": "QDTE",
+        "motivo": "yield bruto 44.30% > máximo 22.0%"
+      },
+      {
+        "ticker": "QQQY",
+        "motivo": "yield bruto 34.34% > máximo 22.0%"
+      },
+      {
+        "ticker": "RDTE",
+        "motivo": "yield bruto 41.34% > máximo 22.0%"
+      },
+      {
+        "ticker": "RNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RQI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RYLD",
+        "motivo": "MDQS 30.6 < mínimo 40"
+      },
+      {
+        "ticker": "SDIV",
+        "motivo": "yield bruto 10.74% < mínimo 12.0%"
+      },
+      {
+        "ticker": "SGOV",
+        "motivo": "yield bruto 3.66% < mínimo 12.0%"
+      },
+      {
+        "ticker": "SHV",
+        "motivo": "yield bruto 3.67% < mínimo 12.0%"
+      },
+      {
+        "ticker": "SHY",
+        "motivo": "yield bruto 3.64% < mínimo 12.0%"
+      },
+      {
+        "ticker": "SJNK",
+        "motivo": "yield bruto 7.46% < mínimo 12.0%"
+      },
+      {
+        "ticker": "SPHD",
+        "motivo": "yield bruto 4.82% < mínimo 12.0%"
+      },
+      {
+        "ticker": "SRLN",
+        "motivo": "yield bruto 7.23% < mínimo 12.0%"
+      },
+      {
+        "ticker": "STAG",
+        "motivo": "frecuencia no mensual"
+      },
+      {
+        "ticker": "SVOL",
+        "motivo": "yield bruto 22.67% > máximo 22.0%"
+      },
+      {
+        "ticker": "TBIL",
+        "motivo": "yield bruto 3.68% < mínimo 12.0%"
+      },
+      {
+        "ticker": "TLT",
+        "motivo": "yield bruto 4.88% < mínimo 12.0%"
+      },
+      {
+        "ticker": "TLTW",
+        "motivo": "yield bruto 10.05% < mínimo 12.0%"
+      },
+      {
+        "ticker": "TSLY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "ULTY",
+        "motivo": "yield bruto 100.24% > máximo 22.0%"
+      },
+      {
+        "ticker": "USFR",
+        "motivo": "yield bruto 3.72% < mínimo 12.0%"
+      },
+      {
+        "ticker": "UTF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "UTG",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "VGSH",
+        "motivo": "yield bruto 3.47% < mínimo 12.0%"
+      },
+      {
+        "ticker": "VUSB",
+        "motivo": "yield bruto 3.94% < mínimo 12.0%"
+      },
+      {
+        "ticker": "XDTE",
+        "motivo": "yield bruto 28.98% > máximo 22.0%"
+      },
+      {
+        "ticker": "XYLD",
+        "motivo": "yield bruto 10.78% < mínimo 12.0%"
+      },
+      {
+        "ticker": "YMAG",
+        "motivo": "yield bruto 47.63% > máximo 22.0%"
+      },
+      {
+        "ticker": "YMAX",
+        "motivo": "yield bruto 59.39% > máximo 22.0%"
+      },
+      {
+        "ticker": "YQQQ",
+        "motivo": "yield bruto 28.85% > máximo 22.0%"
+      }
+    ],
+    "advertencia": "Cartera concentrada: los elegibles con yield 12%-22% y MDQS>=40 disponibles en BingX son pocos fondos de opciones; alta correlación y riesgo de erosión de NAV.",
+    "requiere_confirmacion_humana": true
+  },
+  "E": {
+    "cartera": "E",
+    "nombre": "Ultra High Yield",
+    "objetivo_rentabilidad": ">20% anual",
+    "status": "ok",
+    "metodo": "Selección: top MDQS entre elegibles (disponible BingX, frecuencia mensual o más, yield bruto y vol dentro de reglas). Pesos ∝ MDQS^2 con topes por instrumento y sector; remanente = efectivo.",
+    "reglas": {
+      "yield_bruto_min_pct": 20.0,
+      "yield_bruto_max_pct": null,
+      "mdqs_min": 25,
+      "vol_max_pct": null,
+      "max_peso_instrumento_pct": 8.0,
+      "max_peso_sector_pct": 30.0,
+      "max_peso_sector_excepciones_pct": {
+        "ETF Covered-Call / Opciones": 100.0
+      },
+      "max_posiciones": 15,
+      "obligatorio": []
+    },
+    "pesos": {
+      "XDTE": 0.08,
+      "QDTE": 0.08,
+      "YMAG": 0.08,
+      "YMAX": 0.08,
+      "AIPI": 0.08,
+      "SPYT": 0.08,
+      "RDTE": 0.08,
+      "YQQQ": 0.08,
+      "ULTY": 0.08,
+      "FEPI": 0.08,
+      "SVOL": 0.08
+    },
+    "posiciones": [
+      {
+        "ticker": "XDTE",
+        "nombre": "Roundhill S&P 500 0DTE Covered Call Strategy ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 28.98,
+        "yield_neto_pct": 19.32,
+        "mdqs": 54.7,
+        "volatilidad_pct": 14.5,
+        "max_drawdown_pct": 19.09,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "semanal",
+        "precio": 35.75,
+        "proximo_ex_dividendo": "2026-12-24"
+      },
+      {
+        "ticker": "QDTE",
+        "nombre": "Roundhill Nasdaq-100 0DTE Covered Call ETF Strategy ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 44.3,
+        "yield_neto_pct": 30.05,
+        "mdqs": 52.33,
+        "volatilidad_pct": 20.42,
+        "max_drawdown_pct": 22.86,
+        "riesgo_nivel": "Alto",
+        "frecuencia": "semanal",
+        "precio": 25.79,
+        "proximo_ex_dividendo": "2026-12-24"
+      },
+      {
+        "ticker": "YMAG",
+        "nombre": "YieldMax Magnificent 7 Fund of Option Income ETFs",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 47.63,
+        "yield_neto_pct": 32.0,
+        "mdqs": 51.01,
+        "volatilidad_pct": 21.68,
+        "max_drawdown_pct": 25.96,
+        "riesgo_nivel": "Alto",
+        "frecuencia": "semanal",
+        "precio": 9.71,
+        "proximo_ex_dividendo": "2026-12-30"
+      },
+      {
+        "ticker": "YMAX",
+        "nombre": "YieldMax Universe Fund of Option Income ETFs",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 59.39,
+        "yield_neto_pct": 40.24,
+        "mdqs": 49.58,
+        "volatilidad_pct": 23.79,
+        "max_drawdown_pct": 26.14,
+        "riesgo_nivel": "Alto",
+        "frecuencia": "semanal",
+        "precio": 6.19,
+        "proximo_ex_dividendo": "2026-12-30"
+      },
+      {
+        "ticker": "AIPI",
+        "nombre": "REX AI Equity Premium Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 40.24,
+        "yield_neto_pct": 27.52,
+        "mdqs": 46.75,
+        "volatilidad_pct": 23.94,
+        "max_drawdown_pct": 25.49,
+        "riesgo_nivel": "Alto",
+        "frecuencia": "semanal",
+        "precio": 30.78,
+        "proximo_ex_dividendo": "2026-12-30"
+      },
+      {
+        "ticker": "SPYT",
+        "nombre": "Defiance S&P 500 Target Income ",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 21.93,
+        "yield_neto_pct": 14.43,
+        "mdqs": 46.51,
+        "volatilidad_pct": 15.14,
+        "max_drawdown_pct": 18.24,
+        "riesgo_nivel": "Medio",
+        "frecuencia": "mensual",
+        "precio": 15.75,
+        "proximo_ex_dividendo": "2026-12-31"
+      },
+      {
+        "ticker": "RDTE",
+        "nombre": "Roundhill Russell 2000 0DTE Covered Call Strategy ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 41.34,
+        "yield_neto_pct": 27.97,
+        "mdqs": 42.26,
+        "volatilidad_pct": 18.79,
+        "max_drawdown_pct": 24.32,
+        "riesgo_nivel": "Alto",
+        "frecuencia": "semanal",
+        "precio": 24.03,
+        "proximo_ex_dividendo": "2026-12-24"
+      },
+      {
+        "ticker": "YQQQ",
+        "nombre": "YieldMax Short N100 Option Income Strategy ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 28.85,
+        "yield_neto_pct": 19.09,
+        "mdqs": 41.39,
+        "volatilidad_pct": 18.19,
+        "max_drawdown_pct": 29.1,
+        "riesgo_nivel": "Alto",
+        "frecuencia": "semanal",
+        "precio": 9.218,
+        "proximo_ex_dividendo": "2026-12-24"
+      },
+      {
+        "ticker": "ULTY",
+        "nombre": "YieldMax Ultra Option Income Strategy ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 100.24,
+        "yield_neto_pct": 68.87,
+        "mdqs": 38.59,
+        "volatilidad_pct": 26.33,
+        "max_drawdown_pct": 26.84,
+        "riesgo_nivel": "Alto",
+        "frecuencia": "semanal",
+        "precio": 18.88,
+        "proximo_ex_dividendo": "2026-12-30"
+      },
+      {
+        "ticker": "FEPI",
+        "nombre": "REX FANG & Innovation Equity Premium Income ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 28.21,
+        "yield_neto_pct": 19.1,
+        "mdqs": 28.29,
+        "volatilidad_pct": 21.74,
+        "max_drawdown_pct": 23.56,
+        "riesgo_nivel": "Muy alto",
+        "frecuencia": "semanal",
+        "precio": 36.8045,
+        "proximo_ex_dividendo": "2026-12-30"
+      },
+      {
+        "ticker": "SVOL",
+        "nombre": "Simplify Volatility Premium ETF",
+        "tipo": "ETF",
+        "sector": "ETF Covered-Call / Opciones",
+        "peso": 0.08,
+        "peso_pct": 8.0,
+        "yield_bruto_pct": 22.67,
+        "yield_neto_pct": 15.09,
+        "mdqs": 28.11,
+        "volatilidad_pct": 26.78,
+        "max_drawdown_pct": 33.5,
+        "riesgo_nivel": "Muy alto",
+        "frecuencia": "mensual",
+        "precio": 13.63,
+        "proximo_ex_dividendo": "2026-12-24"
+      }
+    ],
+    "num_posiciones": 11,
+    "peso_invertido_pct": 88.0,
+    "efectivo_pct": 12.0,
+    "metricas_esperadas": {
+      "yield_bruto_ponderado_pct": 37.1,
+      "yield_neto_ponderado_pct": 25.09,
+      "mdqs_ponderado_invertido": 43.59,
+      "mdqs_cartera_con_efectivo": 38.36,
+      "volatilidad_media_ponderada_pct": 18.5,
+      "nota": "Volatilidad media ponderada de los componentes; NO es la volatilidad de la cartera (ver optimize.py para correlaciones y riesgo conjunto)."
+    },
+    "sectores_pct": {
+      "ETF Covered-Call / Opciones": 88.0
+    },
+    "elegibles_count": 11,
+    "elegibles": [
+      "XDTE",
+      "QDTE",
+      "YMAG",
+      "YMAX",
+      "AIPI",
+      "SPYT",
+      "RDTE",
+      "YQQQ",
+      "ULTY",
+      "FEPI",
+      "SVOL"
+    ],
+    "exclusiones": [
+      {
+        "ticker": "ADC",
+        "motivo": "yield bruto 4.37% < mínimo 20.0%"
+      },
+      {
+        "ticker": "AGNC",
+        "motivo": "yield bruto 17.76% < mínimo 20.0%"
+      },
+      {
+        "ticker": "BIL",
+        "motivo": "yield bruto 3.65% < mínimo 20.0%"
+      },
+      {
+        "ticker": "BILS",
+        "motivo": "yield bruto 3.73% < mínimo 20.0%"
+      },
+      {
+        "ticker": "BIV",
+        "motivo": "yield bruto 4.17% < mínimo 20.0%"
+      },
+      {
+        "ticker": "BKLN",
+        "motivo": "yield bruto 6.47% < mínimo 20.0%"
+      },
+      {
+        "ticker": "BME",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "BST",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLM",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CLOZ",
+        "motivo": "yield bruto 7.15% < mínimo 20.0%"
+      },
+      {
+        "ticker": "CONY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CRF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "CSHI",
+        "motivo": "yield bruto 5.27% < mínimo 20.0%"
+      },
+      {
+        "ticker": "DES",
+        "motivo": "yield bruto 2.53% < mínimo 20.0%"
+      },
+      {
+        "ticker": "DGRS",
+        "motivo": "yield bruto 2.27% < mínimo 20.0%"
+      },
+      {
+        "ticker": "DGRW",
+        "motivo": "yield bruto 1.25% < mínimo 20.0%"
+      },
+      {
+        "ticker": "DHS",
+        "motivo": "yield bruto 3.44% < mínimo 20.0%"
+      },
+      {
+        "ticker": "DIVO",
+        "motivo": "yield bruto 6.64% < mínimo 20.0%"
+      },
+      {
+        "ticker": "DLN",
+        "motivo": "yield bruto 1.82% < mínimo 20.0%"
+      },
+      {
+        "ticker": "DNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "DON",
+        "motivo": "yield bruto 2.49% < mínimo 20.0%"
+      },
+      {
+        "ticker": "DTD",
+        "motivo": "yield bruto 1.91% < mínimo 20.0%"
+      },
+      {
+        "ticker": "ECC",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "EPR",
+        "motivo": "yield bruto 6.13% < mínimo 20.0%"
+      },
+      {
+        "ticker": "FLRN",
+        "motivo": "yield bruto 4.25% < mínimo 20.0%"
+      },
+      {
+        "ticker": "FPE",
+        "motivo": "yield bruto 6.37% < mínimo 20.0%"
+      },
+      {
+        "ticker": "FPEI",
+        "motivo": "yield bruto 6.38% < mínimo 20.0%"
+      },
+      {
+        "ticker": "FTHI",
+        "motivo": "yield bruto 9.53% < mínimo 20.0%"
+      },
+      {
+        "ticker": "FTQI",
+        "motivo": "yield bruto 11.96% < mínimo 20.0%"
+      },
+      {
+        "ticker": "GAIN",
+        "motivo": "yield bruto 6.99% < mínimo 20.0%"
+      },
+      {
+        "ticker": "GLAD",
+        "motivo": "yield bruto 11.12% < mínimo 20.0%"
+      },
+      {
+        "ticker": "GOF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "GOOD",
+        "motivo": "yield bruto 13.62% < mínimo 20.0%"
+      },
+      {
+        "ticker": "GPIQ",
+        "motivo": "yield bruto 10.93% < mínimo 20.0%"
+      },
+      {
+        "ticker": "GPIX",
+        "motivo": "yield bruto 8.64% < mínimo 20.0%"
+      },
+      {
+        "ticker": "HDV",
+        "motivo": "yield bruto 3.03% < mínimo 20.0%"
+      },
+      {
+        "ticker": "HRZN",
+        "motivo": "MDQS 12.4 < mínimo 25"
+      },
+      {
+        "ticker": "HYDB",
+        "motivo": "yield bruto 7.39% < mínimo 20.0%"
+      },
+      {
+        "ticker": "HYG",
+        "motivo": "yield bruto 6.24% < mínimo 20.0%"
+      },
+      {
+        "ticker": "HYLS",
+        "motivo": "yield bruto 6.88% < mínimo 20.0%"
+      },
+      {
+        "ticker": "HYSA",
+        "motivo": "yield bruto 6.81% < mínimo 20.0%"
+      },
+      {
+        "ticker": "ICLO",
+        "motivo": "yield bruto 5.22% < mínimo 20.0%"
+      },
+      {
+        "ticker": "ICSH",
+        "motivo": "yield bruto 4.13% < mínimo 20.0%"
+      },
+      {
+        "ticker": "IEF",
+        "motivo": "yield bruto 4.14% < mínimo 20.0%"
+      },
+      {
+        "ticker": "IWMY",
+        "motivo": "MDQS 15.7 < mínimo 25"
+      },
+      {
+        "ticker": "JAAA",
+        "motivo": "yield bruto 4.80% < mínimo 20.0%"
+      },
+      {
+        "ticker": "JBBB",
+        "motivo": "yield bruto 6.21% < mínimo 20.0%"
+      },
+      {
+        "ticker": "JEPI",
+        "motivo": "yield bruto 8.11% < mínimo 20.0%"
+      },
+      {
+        "ticker": "JEPQ",
+        "motivo": "yield bruto 12.70% < mínimo 20.0%"
+      },
+      {
+        "ticker": "JPST",
+        "motivo": "yield bruto 4.31% < mínimo 20.0%"
+      },
+      {
+        "ticker": "KBWD",
+        "motivo": "yield bruto 17.01% < mínimo 20.0%"
+      },
+      {
+        "ticker": "KBWY",
+        "motivo": "yield bruto 9.25% < mínimo 20.0%"
+      },
+      {
+        "ticker": "LQD",
+        "motivo": "yield bruto 4.95% < mínimo 20.0%"
+      },
+      {
+        "ticker": "LTC",
+        "motivo": "yield bruto 5.13% < mínimo 20.0%"
+      },
+      {
+        "ticker": "MAIN",
+        "motivo": "yield bruto 7.33% < mínimo 20.0%"
+      },
+      {
+        "ticker": "MINT",
+        "motivo": "yield bruto 4.03% < mínimo 20.0%"
+      },
+      {
+        "ticker": "MSTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "NVDY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "O",
+        "motivo": "yield bruto 5.51% < mínimo 20.0%"
+      },
+      {
+        "ticker": "OBIL",
+        "motivo": "yield bruto 3.80% < mínimo 20.0%"
+      },
+      {
+        "ticker": "OXLC",
+        "motivo": "MDQS 4.1 < mínimo 25"
+      },
+      {
+        "ticker": "PDI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PDO",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PFF",
+        "motivo": "yield bruto 6.34% < mínimo 20.0%"
+      },
+      {
+        "ticker": "PFFA",
+        "motivo": "yield bruto 11.87% < mínimo 20.0%"
+      },
+      {
+        "ticker": "PFFD",
+        "motivo": "yield bruto 7.25% < mínimo 20.0%"
+      },
+      {
+        "ticker": "PFFV",
+        "motivo": "yield bruto 8.59% < mínimo 20.0%"
+      },
+      {
+        "ticker": "PFLT",
+        "motivo": "yield bruto 16.85% < mínimo 20.0%"
+      },
+      {
+        "ticker": "PGX",
+        "motivo": "yield bruto 7.20% < mínimo 20.0%"
+      },
+      {
+        "ticker": "PSEC",
+        "motivo": "MDQS 4.2 < mínimo 25"
+      },
+      {
+        "ticker": "PTY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "PULS",
+        "motivo": "yield bruto 4.35% < mínimo 20.0%"
+      },
+      {
+        "ticker": "QQQI",
+        "motivo": "yield bruto 15.09% < mínimo 20.0%"
+      },
+      {
+        "ticker": "QQQY",
+        "motivo": "MDQS 21.9 < mínimo 25"
+      },
+      {
+        "ticker": "QYLD",
+        "motivo": "yield bruto 12.47% < mínimo 20.0%"
+      },
+      {
+        "ticker": "RNP",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RQI",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "RYLD",
+        "motivo": "yield bruto 12.13% < mínimo 20.0%"
+      },
+      {
+        "ticker": "SDIV",
+        "motivo": "yield bruto 10.74% < mínimo 20.0%"
+      },
+      {
+        "ticker": "SGOV",
+        "motivo": "yield bruto 3.66% < mínimo 20.0%"
+      },
+      {
+        "ticker": "SHV",
+        "motivo": "yield bruto 3.67% < mínimo 20.0%"
+      },
+      {
+        "ticker": "SHY",
+        "motivo": "yield bruto 3.64% < mínimo 20.0%"
+      },
+      {
+        "ticker": "SJNK",
+        "motivo": "yield bruto 7.46% < mínimo 20.0%"
+      },
+      {
+        "ticker": "SPHD",
+        "motivo": "yield bruto 4.82% < mínimo 20.0%"
+      },
+      {
+        "ticker": "SPYI",
+        "motivo": "yield bruto 12.44% < mínimo 20.0%"
+      },
+      {
+        "ticker": "SRLN",
+        "motivo": "yield bruto 7.23% < mínimo 20.0%"
+      },
+      {
+        "ticker": "STAG",
+        "motivo": "frecuencia no mensual"
+      },
+      {
+        "ticker": "TBIL",
+        "motivo": "yield bruto 3.68% < mínimo 20.0%"
+      },
+      {
+        "ticker": "TLT",
+        "motivo": "yield bruto 4.88% < mínimo 20.0%"
+      },
+      {
+        "ticker": "TLTW",
+        "motivo": "yield bruto 10.05% < mínimo 20.0%"
+      },
+      {
+        "ticker": "TSLY",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "TSPY",
+        "motivo": "yield bruto 14.91% < mínimo 20.0%"
+      },
+      {
+        "ticker": "USFR",
+        "motivo": "yield bruto 3.72% < mínimo 20.0%"
+      },
+      {
+        "ticker": "UTF",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "UTG",
+        "motivo": "no disponible en BingX"
+      },
+      {
+        "ticker": "VGSH",
+        "motivo": "yield bruto 3.47% < mínimo 20.0%"
+      },
+      {
+        "ticker": "VUSB",
+        "motivo": "yield bruto 3.94% < mínimo 20.0%"
+      },
+      {
+        "ticker": "XYLD",
+        "motivo": "yield bruto 10.78% < mínimo 20.0%"
+      }
+    ],
+    "advertencia": "Cartera de investigación: riesgo extremo de erosión de capital y recortes. No recomendada como cartera núcleo.",
+    "requiere_confirmacion_humana": true
+  }
+}

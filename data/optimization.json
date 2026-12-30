@@ -1,0 +1,1924 @@
+{
+  "generated_at": "2026-12-24T04:35:34.987903+00:00",
+  "data_ready": true,
+  "rf_anual_pct": 3.66,
+  "metodologia": {
+    "ventana_optimizacion": "2024-01 a 2026-12 (36 meses)",
+    "universo_optimizacion": 30,
+    "seleccion_universo": "disponibles BingX con pago mensual/semanal y MDQS; top 30 por MDQS con >=36 retornos mensuales",
+    "shrinkage_covarianza": 0.25,
+    "tope_por_instrumento_pct": 15.0,
+    "restricciones": "long-only, suma pesos = 1, sin apalancamiento",
+    "limitaciones": [
+      "Retornos esperados = media histórica de 36 meses (ruidosa); Sharpe esperado es in-sample.",
+      "Covarianza con shrinkage diagonal 25% por muestra corta (T=36, n hasta 30).",
+      "CVaR usa 36 observaciones mensuales; cola estimada con pocos datos.",
+      "Walk-forward excluye fondos sin serie completa 2017-2026 (sesgo de supervivencia/antigüedad).",
+      "No incluye costos de transacción, spreads ni impuestos."
+    ]
+  },
+  "estrategias": {
+    "markowitz_max_sharpe": {
+      "pesos": [
+        {
+          "ticker": "PULS",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "JPST",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "JAAA",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "SGOV",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "USFR",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "FLRN",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "BKLN",
+          "peso_pct": 7.28
+        },
+        {
+          "ticker": "LTC",
+          "peso_pct": 1.27
+        },
+        {
+          "ticker": "JBBB",
+          "peso_pct": 0.65
+        }
+      ],
+      "num_posiciones": 9,
+      "retorno_esperado_anual_pct": 5.14,
+      "volatilidad_anual_pct": 0.42,
+      "sharpe_esperado": 3.533,
+      "cvar_95_mensual_hist_pct": -0.649,
+      "concentracion_hhi": 0.14053,
+      "num_efectivo_activos": 7.12,
+      "max_peso_pct": 15.0,
+      "exceso_retorno_vs_rf_pct": 1.48
+    },
+    "min_variance": {
+      "pesos": [
+        {
+          "ticker": "SGOV",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "PULS",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "FLRN",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "USFR",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "JPST",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "JAAA",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "BKLN",
+          "peso_pct": 7.63
+        },
+        {
+          "ticker": "JBBB",
+          "peso_pct": 1.42
+        },
+        {
+          "ticker": "LTC",
+          "peso_pct": 0.75
+        }
+      ],
+      "num_posiciones": 9,
+      "retorno_esperado_anual_pct": 5.01,
+      "volatilidad_anual_pct": 0.39,
+      "sharpe_esperado": 3.419,
+      "cvar_95_mensual_hist_pct": -0.626,
+      "concentracion_hhi": 0.14108,
+      "num_efectivo_activos": 7.09,
+      "max_peso_pct": 15.0,
+      "exceso_retorno_vs_rf_pct": 1.35
+    },
+    "risk_parity": {
+      "pesos": [
+        {
+          "ticker": "SGOV",
+          "peso_pct": 28.95
+        },
+        {
+          "ticker": "USFR",
+          "peso_pct": 24.02
+        },
+        {
+          "ticker": "FLRN",
+          "peso_pct": 10.09
+        },
+        {
+          "ticker": "JPST",
+          "peso_pct": 9.42
+        },
+        {
+          "ticker": "PULS",
+          "peso_pct": 7.77
+        },
+        {
+          "ticker": "JAAA",
+          "peso_pct": 6.17
+        },
+        {
+          "ticker": "BKLN",
+          "peso_pct": 3.26
+        },
+        {
+          "ticker": "JBBB",
+          "peso_pct": 2.12
+        },
+        {
+          "ticker": "SJNK",
+          "peso_pct": 1.05
+        },
+        {
+          "ticker": "LTC",
+          "peso_pct": 0.54
+        }
+      ],
+      "num_posiciones": 10,
+      "retorno_esperado_anual_pct": 5.32,
+      "volatilidad_anual_pct": 0.7,
+      "sharpe_esperado": 2.365,
+      "cvar_95_mensual_hist_pct": -0.823,
+      "concentracion_hhi": 0.17227,
+      "num_efectivo_activos": 5.8,
+      "max_peso_pct": 28.95,
+      "exceso_retorno_vs_rf_pct": 1.66
+    },
+    "cvar_95": {
+      "pesos": [
+        {
+          "ticker": "DHS",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "DLN",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "GPIQ",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "LTC",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "HDV",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "MAIN",
+          "peso_pct": 15.0
+        },
+        {
+          "ticker": "FTQI",
+          "peso_pct": 10.0
+        }
+      ],
+      "num_posiciones": 7,
+      "retorno_esperado_anual_pct": 16.93,
+      "volatilidad_anual_pct": 7.56,
+      "sharpe_esperado": 1.757,
+      "cvar_95_mensual_hist_pct": -5.288,
+      "concentracion_hhi": 0.145,
+      "num_efectivo_activos": 6.9,
+      "max_peso_pct": 15.0,
+      "exceso_retorno_vs_rf_pct": 13.27
+    },
+    "equal_weight": {
+      "pesos": [
+        {
+          "ticker": "JEPQ",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "SPYI",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "FTQI",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "DHS",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "DLN",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "GPIQ",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "GPIX",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "FTHI",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "DGRW",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "LTC",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "HDV",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "ADC",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "EPR",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "DIVO",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "JAAA",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "SPHD",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "DES",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "DGRS",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "MAIN",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "DON",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "SGOV",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "O",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "SJNK",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "JBBB",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "DTD",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "PULS",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "FLRN",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "USFR",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "JPST",
+          "peso_pct": 3.33
+        },
+        {
+          "ticker": "BKLN",
+          "peso_pct": 3.33
+        }
+      ],
+      "num_posiciones": 30,
+      "retorno_esperado_anual_pct": 10.93,
+      "volatilidad_anual_pct": 5.76,
+      "sharpe_esperado": 1.263,
+      "cvar_95_mensual_hist_pct": -4.138,
+      "concentracion_hhi": 0.03333,
+      "num_efectivo_activos": 30.0,
+      "max_peso_pct": 3.33,
+      "exceso_retorno_vs_rf_pct": 7.27
+    }
+  },
+  "frontera_eficiente": [
+    {
+      "retorno_objetivo_pct": 5.01,
+      "volatilidad_pct": 0.39,
+      "sharpe": 3.419
+    },
+    {
+      "retorno_objetivo_pct": 5.81,
+      "volatilidad_pct": 0.72,
+      "sharpe": 3.001
+    },
+    {
+      "retorno_objetivo_pct": 6.61,
+      "volatilidad_pct": 1.12,
+      "sharpe": 2.639
+    },
+    {
+      "retorno_objetivo_pct": 7.41,
+      "volatilidad_pct": 1.54,
+      "sharpe": 2.438
+    },
+    {
+      "retorno_objetivo_pct": 8.21,
+      "volatilidad_pct": 1.97,
+      "sharpe": 2.311
+    },
+    {
+      "retorno_objetivo_pct": 9.01,
+      "volatilidad_pct": 2.4,
+      "sharpe": 2.226
+    },
+    {
+      "retorno_objetivo_pct": 9.81,
+      "volatilidad_pct": 2.84,
+      "sharpe": 2.163
+    },
+    {
+      "retorno_objetivo_pct": 10.61,
+      "volatilidad_pct": 3.29,
+      "sharpe": 2.114
+    },
+    {
+      "retorno_objetivo_pct": 11.41,
+      "volatilidad_pct": 3.73,
+      "sharpe": 2.075
+    },
+    {
+      "retorno_objetivo_pct": 12.21,
+      "volatilidad_pct": 4.19,
+      "sharpe": 2.041
+    },
+    {
+      "retorno_objetivo_pct": 13.01,
+      "volatilidad_pct": 4.65,
+      "sharpe": 2.011
+    },
+    {
+      "retorno_objetivo_pct": 13.81,
+      "volatilidad_pct": 5.12,
+      "sharpe": 1.983
+    },
+    {
+      "retorno_objetivo_pct": 14.61,
+      "volatilidad_pct": 5.61,
+      "sharpe": 1.952
+    },
+    {
+      "retorno_objetivo_pct": 15.41,
+      "volatilidad_pct": 6.13,
+      "sharpe": 1.917
+    },
+    {
+      "retorno_objetivo_pct": 16.21,
+      "volatilidad_pct": 6.67,
+      "sharpe": 1.88
+    },
+    {
+      "retorno_objetivo_pct": 17.01,
+      "volatilidad_pct": 7.54,
+      "sharpe": 1.77
+    }
+  ],
+  "matriz_correlacion": {
+    "tickers": [
+      "JEPQ",
+      "SPYI",
+      "FTQI",
+      "DHS",
+      "DLN",
+      "GPIQ",
+      "GPIX",
+      "FTHI",
+      "DGRW",
+      "LTC",
+      "HDV",
+      "ADC",
+      "EPR",
+      "DIVO",
+      "JAAA",
+      "SPHD",
+      "DES",
+      "DGRS",
+      "MAIN",
+      "DON",
+      "SGOV",
+      "O",
+      "SJNK",
+      "JBBB",
+      "DTD",
+      "PULS",
+      "FLRN",
+      "USFR",
+      "JPST",
+      "BKLN"
+    ],
+    "matriz": [
+      [
+        1.0,
+        0.85,
+        0.932,
+        0.026,
+        0.487,
+        0.949,
+        0.858,
+        0.842,
+        0.681,
+        -0.031,
+        -0.147,
+        -0.281,
+        0.022,
+        0.473,
+        0.438,
+        -0.087,
+        0.254,
+        0.301,
+        0.214,
+        0.237,
+        0.093,
+        -0.221,
+        0.481,
+        0.47,
+        0.453,
+        0.275,
+        0.514,
+        0.112,
+        0.139,
+        0.333
+      ],
+      [
+        0.85,
+        1.0,
+        0.887,
+        0.386,
+        0.807,
+        0.869,
+        0.994,
+        0.923,
+        0.932,
+        0.12,
+        0.211,
+        -0.02,
+        0.32,
+        0.764,
+        0.502,
+        0.296,
+        0.525,
+        0.566,
+        0.262,
+        0.584,
+        0.184,
+        0.109,
+        0.708,
+        0.443,
+        0.784,
+        0.495,
+        0.558,
+        0.165,
+        0.34,
+        0.358
+      ],
+      [
+        0.932,
+        0.887,
+        1.0,
+        0.13,
+        0.581,
+        0.919,
+        0.905,
+        0.882,
+        0.733,
+        0.017,
+        -0.052,
+        -0.192,
+        0.083,
+        0.548,
+        0.463,
+        0.015,
+        0.395,
+        0.436,
+        0.239,
+        0.384,
+        0.021,
+        -0.135,
+        0.547,
+        0.456,
+        0.559,
+        0.194,
+        0.413,
+        0.025,
+        0.128,
+        0.426
+      ],
+      [
+        0.026,
+        0.386,
+        0.13,
+        1.0,
+        0.821,
+        -0.001,
+        0.371,
+        0.43,
+        0.633,
+        0.538,
+        0.911,
+        0.511,
+        0.547,
+        0.738,
+        0.124,
+        0.935,
+        0.851,
+        0.817,
+        0.197,
+        0.906,
+        0.11,
+        0.651,
+        0.593,
+        0.032,
+        0.856,
+        0.463,
+        0.186,
+        0.101,
+        0.389,
+        -0.028
+      ],
+      [
+        0.487,
+        0.807,
+        0.581,
+        0.821,
+        1.0,
+        0.481,
+        0.797,
+        0.796,
+        0.946,
+        0.421,
+        0.721,
+        0.307,
+        0.553,
+        0.919,
+        0.305,
+        0.758,
+        0.762,
+        0.767,
+        0.253,
+        0.868,
+        0.158,
+        0.5,
+        0.778,
+        0.194,
+        0.994,
+        0.522,
+        0.437,
+        0.129,
+        0.459,
+        0.169
+      ],
+      [
+        0.949,
+        0.869,
+        0.919,
+        -0.001,
+        0.481,
+        1.0,
+        0.888,
+        0.792,
+        0.695,
+        -0.069,
+        -0.188,
+        -0.225,
+        0.128,
+        0.429,
+        0.435,
+        -0.107,
+        0.257,
+        0.289,
+        0.128,
+        0.231,
+        0.041,
+        -0.168,
+        0.493,
+        0.471,
+        0.45,
+        0.255,
+        0.468,
+        0.029,
+        0.136,
+        0.325
+      ],
+      [
+        0.858,
+        0.994,
+        0.905,
+        0.371,
+        0.797,
+        0.888,
+        1.0,
+        0.924,
+        0.921,
+        0.111,
+        0.191,
+        -0.021,
+        0.325,
+        0.737,
+        0.512,
+        0.28,
+        0.533,
+        0.573,
+        0.257,
+        0.583,
+        0.166,
+        0.098,
+        0.7,
+        0.456,
+        0.775,
+        0.462,
+        0.563,
+        0.153,
+        0.317,
+        0.37
+      ],
+      [
+        0.842,
+        0.923,
+        0.882,
+        0.43,
+        0.796,
+        0.792,
+        0.924,
+        1.0,
+        0.871,
+        0.183,
+        0.256,
+        -0.027,
+        0.239,
+        0.788,
+        0.495,
+        0.317,
+        0.587,
+        0.629,
+        0.282,
+        0.62,
+        0.248,
+        0.072,
+        0.73,
+        0.385,
+        0.783,
+        0.483,
+        0.575,
+        0.242,
+        0.336,
+        0.351
+      ],
+      [
+        0.681,
+        0.932,
+        0.733,
+        0.633,
+        0.946,
+        0.695,
+        0.921,
+        0.871,
+        1.0,
+        0.327,
+        0.507,
+        0.164,
+        0.462,
+        0.883,
+        0.383,
+        0.558,
+        0.654,
+        0.673,
+        0.236,
+        0.744,
+        0.185,
+        0.341,
+        0.754,
+        0.282,
+        0.927,
+        0.531,
+        0.52,
+        0.134,
+        0.434,
+        0.215
+      ],
+      [
+        -0.031,
+        0.12,
+        0.017,
+        0.538,
+        0.421,
+        -0.069,
+        0.111,
+        0.183,
+        0.327,
+        1.0,
+        0.578,
+        0.458,
+        0.407,
+        0.328,
+        -0.251,
+        0.519,
+        0.411,
+        0.361,
+        -0.131,
+        0.441,
+        -0.064,
+        0.471,
+        0.036,
+        -0.244,
+        0.434,
+        -0.001,
+        -0.056,
+        -0.137,
+        0.052,
+        -0.316
+      ],
+      [
+        -0.147,
+        0.211,
+        -0.052,
+        0.911,
+        0.721,
+        -0.188,
+        0.191,
+        0.256,
+        0.507,
+        0.578,
+        1.0,
+        0.424,
+        0.518,
+        0.643,
+        -0.035,
+        0.915,
+        0.648,
+        0.623,
+        0.163,
+        0.753,
+        0.013,
+        0.674,
+        0.429,
+        -0.159,
+        0.737,
+        0.346,
+        0.077,
+        0.051,
+        0.362,
+        -0.161
+      ],
+      [
+        -0.281,
+        -0.02,
+        -0.192,
+        0.511,
+        0.307,
+        -0.225,
+        -0.021,
+        -0.027,
+        0.164,
+        0.458,
+        0.424,
+        1.0,
+        0.467,
+        0.278,
+        -0.217,
+        0.597,
+        0.436,
+        0.377,
+        -0.173,
+        0.456,
+        0.135,
+        0.749,
+        0.268,
+        -0.189,
+        0.346,
+        0.15,
+        -0.068,
+        -0.095,
+        0.422,
+        -0.302
+      ],
+      [
+        0.022,
+        0.32,
+        0.083,
+        0.547,
+        0.553,
+        0.128,
+        0.325,
+        0.239,
+        0.462,
+        0.407,
+        0.518,
+        0.467,
+        1.0,
+        0.404,
+        -0.021,
+        0.6,
+        0.433,
+        0.385,
+        0.154,
+        0.497,
+        -0.162,
+        0.701,
+        0.472,
+        -0.036,
+        0.548,
+        0.264,
+        0.208,
+        -0.137,
+        0.299,
+        -0.176
+      ],
+      [
+        0.473,
+        0.764,
+        0.548,
+        0.738,
+        0.919,
+        0.429,
+        0.737,
+        0.788,
+        0.883,
+        0.328,
+        0.643,
+        0.278,
+        0.404,
+        1.0,
+        0.286,
+        0.661,
+        0.691,
+        0.71,
+        0.236,
+        0.808,
+        0.19,
+        0.43,
+        0.758,
+        0.12,
+        0.919,
+        0.545,
+        0.385,
+        0.172,
+        0.477,
+        0.17
+      ],
+      [
+        0.438,
+        0.502,
+        0.463,
+        0.124,
+        0.305,
+        0.435,
+        0.512,
+        0.495,
+        0.383,
+        -0.251,
+        -0.035,
+        -0.217,
+        -0.021,
+        0.286,
+        1.0,
+        0.09,
+        0.281,
+        0.352,
+        0.62,
+        0.305,
+        0.517,
+        -0.197,
+        0.44,
+        0.846,
+        0.319,
+        0.521,
+        0.61,
+        0.651,
+        0.215,
+        0.61
+      ],
+      [
+        -0.087,
+        0.296,
+        0.015,
+        0.935,
+        0.758,
+        -0.107,
+        0.28,
+        0.317,
+        0.558,
+        0.519,
+        0.915,
+        0.597,
+        0.6,
+        0.661,
+        0.09,
+        1.0,
+        0.751,
+        0.727,
+        0.194,
+        0.851,
+        0.198,
+        0.771,
+        0.578,
+        -0.042,
+        0.787,
+        0.491,
+        0.244,
+        0.13,
+        0.502,
+        -0.061
+      ],
+      [
+        0.254,
+        0.525,
+        0.395,
+        0.851,
+        0.762,
+        0.257,
+        0.533,
+        0.587,
+        0.654,
+        0.411,
+        0.648,
+        0.436,
+        0.433,
+        0.691,
+        0.281,
+        0.751,
+        1.0,
+        0.982,
+        0.251,
+        0.932,
+        0.087,
+        0.513,
+        0.636,
+        0.2,
+        0.82,
+        0.439,
+        0.209,
+        0.075,
+        0.305,
+        0.093
+      ],
+      [
+        0.301,
+        0.566,
+        0.436,
+        0.817,
+        0.767,
+        0.289,
+        0.573,
+        0.629,
+        0.673,
+        0.361,
+        0.623,
+        0.377,
+        0.385,
+        0.71,
+        0.352,
+        0.727,
+        0.982,
+        1.0,
+        0.313,
+        0.934,
+        0.119,
+        0.47,
+        0.626,
+        0.262,
+        0.825,
+        0.475,
+        0.279,
+        0.157,
+        0.283,
+        0.118
+      ],
+      [
+        0.214,
+        0.262,
+        0.239,
+        0.197,
+        0.253,
+        0.128,
+        0.257,
+        0.282,
+        0.236,
+        -0.131,
+        0.163,
+        -0.173,
+        0.154,
+        0.236,
+        0.62,
+        0.194,
+        0.251,
+        0.313,
+        1.0,
+        0.305,
+        0.162,
+        0.01,
+        0.374,
+        0.599,
+        0.259,
+        0.283,
+        0.371,
+        0.406,
+        0.129,
+        0.406
+      ],
+      [
+        0.237,
+        0.584,
+        0.384,
+        0.906,
+        0.868,
+        0.231,
+        0.583,
+        0.62,
+        0.744,
+        0.441,
+        0.753,
+        0.456,
+        0.497,
+        0.808,
+        0.305,
+        0.851,
+        0.932,
+        0.934,
+        0.305,
+        1.0,
+        0.156,
+        0.555,
+        0.676,
+        0.173,
+        0.913,
+        0.492,
+        0.293,
+        0.155,
+        0.364,
+        0.141
+      ],
+      [
+        0.093,
+        0.184,
+        0.021,
+        0.11,
+        0.158,
+        0.041,
+        0.166,
+        0.248,
+        0.185,
+        -0.064,
+        0.013,
+        0.135,
+        -0.162,
+        0.19,
+        0.517,
+        0.198,
+        0.087,
+        0.119,
+        0.162,
+        0.156,
+        1.0,
+        0.011,
+        0.296,
+        0.312,
+        0.16,
+        0.688,
+        0.631,
+        0.754,
+        0.541,
+        0.234
+      ],
+      [
+        -0.221,
+        0.109,
+        -0.135,
+        0.651,
+        0.5,
+        -0.168,
+        0.098,
+        0.072,
+        0.341,
+        0.471,
+        0.674,
+        0.749,
+        0.701,
+        0.43,
+        -0.197,
+        0.771,
+        0.513,
+        0.47,
+        0.01,
+        0.555,
+        0.011,
+        1.0,
+        0.452,
+        -0.245,
+        0.522,
+        0.283,
+        0.093,
+        -0.158,
+        0.525,
+        -0.281
+      ],
+      [
+        0.481,
+        0.708,
+        0.547,
+        0.593,
+        0.778,
+        0.493,
+        0.7,
+        0.73,
+        0.754,
+        0.036,
+        0.429,
+        0.268,
+        0.472,
+        0.758,
+        0.44,
+        0.578,
+        0.636,
+        0.626,
+        0.374,
+        0.676,
+        0.296,
+        0.452,
+        1.0,
+        0.3,
+        0.779,
+        0.554,
+        0.5,
+        0.103,
+        0.689,
+        0.423
+      ],
+      [
+        0.47,
+        0.443,
+        0.456,
+        0.032,
+        0.194,
+        0.471,
+        0.456,
+        0.385,
+        0.282,
+        -0.244,
+        -0.159,
+        -0.189,
+        -0.036,
+        0.12,
+        0.846,
+        -0.042,
+        0.2,
+        0.262,
+        0.599,
+        0.173,
+        0.312,
+        -0.245,
+        0.3,
+        1.0,
+        0.204,
+        0.375,
+        0.501,
+        0.481,
+        -0.004,
+        0.512
+      ],
+      [
+        0.453,
+        0.784,
+        0.559,
+        0.856,
+        0.994,
+        0.45,
+        0.775,
+        0.783,
+        0.927,
+        0.434,
+        0.737,
+        0.346,
+        0.548,
+        0.919,
+        0.319,
+        0.787,
+        0.82,
+        0.825,
+        0.259,
+        0.913,
+        0.16,
+        0.522,
+        0.779,
+        0.204,
+        1.0,
+        0.531,
+        0.416,
+        0.137,
+        0.451,
+        0.171
+      ],
+      [
+        0.275,
+        0.495,
+        0.194,
+        0.463,
+        0.522,
+        0.255,
+        0.462,
+        0.483,
+        0.531,
+        -0.001,
+        0.346,
+        0.15,
+        0.264,
+        0.545,
+        0.521,
+        0.491,
+        0.439,
+        0.475,
+        0.283,
+        0.492,
+        0.688,
+        0.283,
+        0.554,
+        0.375,
+        0.531,
+        1.0,
+        0.724,
+        0.692,
+        0.579,
+        0.052
+      ],
+      [
+        0.514,
+        0.558,
+        0.413,
+        0.186,
+        0.437,
+        0.468,
+        0.563,
+        0.575,
+        0.52,
+        -0.056,
+        0.077,
+        -0.068,
+        0.208,
+        0.385,
+        0.61,
+        0.244,
+        0.209,
+        0.279,
+        0.371,
+        0.293,
+        0.631,
+        0.093,
+        0.5,
+        0.501,
+        0.416,
+        0.724,
+        1.0,
+        0.66,
+        0.439,
+        0.221
+      ],
+      [
+        0.112,
+        0.165,
+        0.025,
+        0.101,
+        0.129,
+        0.029,
+        0.153,
+        0.242,
+        0.134,
+        -0.137,
+        0.051,
+        -0.095,
+        -0.137,
+        0.172,
+        0.651,
+        0.13,
+        0.075,
+        0.157,
+        0.406,
+        0.155,
+        0.754,
+        -0.158,
+        0.103,
+        0.481,
+        0.137,
+        0.692,
+        0.66,
+        1.0,
+        0.183,
+        0.147
+      ],
+      [
+        0.139,
+        0.34,
+        0.128,
+        0.389,
+        0.459,
+        0.136,
+        0.317,
+        0.336,
+        0.434,
+        0.052,
+        0.362,
+        0.422,
+        0.299,
+        0.477,
+        0.215,
+        0.502,
+        0.305,
+        0.283,
+        0.129,
+        0.364,
+        0.541,
+        0.525,
+        0.689,
+        -0.004,
+        0.451,
+        0.579,
+        0.439,
+        0.183,
+        1.0,
+        0.051
+      ],
+      [
+        0.333,
+        0.358,
+        0.426,
+        -0.028,
+        0.169,
+        0.325,
+        0.37,
+        0.351,
+        0.215,
+        -0.316,
+        -0.161,
+        -0.302,
+        -0.176,
+        0.17,
+        0.61,
+        -0.061,
+        0.093,
+        0.118,
+        0.406,
+        0.141,
+        0.234,
+        -0.281,
+        0.423,
+        0.512,
+        0.171,
+        0.052,
+        0.221,
+        0.147,
+        0.051,
+        1.0
+      ]
+    ]
+  },
+  "monte_carlo": {
+    "meta": {
+      "n_activos": 45,
+      "meses": 36,
+      "desde": "2024-01",
+      "hasta": "2026-12",
+      "paths": 10000,
+      "meses_horizonte": 120,
+      "seed": 20261224,
+      "nota": "Bootstrap i.i.d. de retornos mensuales reales de los activos con 36 meses completos; pesos de cartera renormalizados a la cobertura disponible. No incluye impuestos ni retención."
+    },
+    "resultados": {
+      "markowitz_max_sharpe": {
+        "status": "ok",
+        "metodo": "bootstrap i.i.d. de retornos mensuales históricos (ventana indicada) x 10.000 caminos x 120 meses; sin costos ni impuestos",
+        "acumulacion_usd_10k": {
+          "p5": 16315.7,
+          "p25": 16536.1,
+          "p50": 16689.48,
+          "p75": 16850.05,
+          "p95": 17081.13
+        },
+        "cagr_anual_pct": {
+          "p5": 5.02,
+          "p50": 5.26,
+          "p95": 5.5
+        },
+        "prob_pérdida_nominal": 0.0,
+        "retiro_4pct_anual_usd_10k": {
+          "retiro_mensual_usd": 33.33,
+          "terminal_p5": 11161.23,
+          "terminal_p50": 11478.47,
+          "terminal_p95": 11800.4,
+          "prob_agotada_pct": 0.0,
+          "ingreso_total_p50": 4000.0,
+          "nota": "retiro fijo mensual sin ajuste por inflación; no modela impuestos ni retención"
+        }
+      },
+      "min_variance": {
+        "status": "ok",
+        "metodo": "bootstrap i.i.d. de retornos mensuales históricos (ventana indicada) x 10.000 caminos x 120 meses; sin costos ni impuestos",
+        "acumulacion_usd_10k": {
+          "p5": 16127.87,
+          "p25": 16340.59,
+          "p50": 16486.51,
+          "p75": 16635.55,
+          "p95": 16846.28
+        },
+        "cagr_anual_pct": {
+          "p5": 4.9,
+          "p50": 5.13,
+          "p95": 5.35
+        },
+        "prob_pérdida_nominal": 0.0,
+        "retiro_4pct_anual_usd_10k": {
+          "retiro_mensual_usd": 33.33,
+          "terminal_p5": 11008.25,
+          "terminal_p50": 11308.46,
+          "terminal_p95": 11607.65,
+          "prob_agotada_pct": 0.0,
+          "ingreso_total_p50": 4000.0,
+          "nota": "retiro fijo mensual sin ajuste por inflación; no modela impuestos ni retención"
+        }
+      },
+      "risk_parity": {
+        "status": "ok",
+        "metodo": "bootstrap i.i.d. de retornos mensuales históricos (ventana indicada) x 10.000 caminos x 120 meses; sin costos ni impuestos",
+        "acumulacion_usd_10k": {
+          "p5": 16318.59,
+          "p25": 16720.99,
+          "p50": 16992.48,
+          "p75": 17284.22,
+          "p95": 17712.23
+        },
+        "cagr_anual_pct": {
+          "p5": 5.02,
+          "p50": 5.44,
+          "p95": 5.88
+        },
+        "prob_pérdida_nominal": 0.0,
+        "retiro_4pct_anual_usd_10k": {
+          "retiro_mensual_usd": 33.33,
+          "terminal_p5": 11166.97,
+          "terminal_p50": 11730.53,
+          "terminal_p95": 12332.52,
+          "prob_agotada_pct": 0.0,
+          "ingreso_total_p50": 4000.0,
+          "nota": "retiro fijo mensual sin ajuste por inflación; no modela impuestos ni retención"
+        }
+      },
+      "cvar_95": {
+        "status": "ok",
+        "metodo": "bootstrap i.i.d. de retornos mensuales históricos (ventana indicada) x 10.000 caminos x 120 meses; sin costos ni impuestos",
+        "acumulacion_usd_10k": {
+          "p5": 34215.18,
+          "p25": 43790.78,
+          "p50": 51794.16,
+          "p75": 61674.22,
+          "p95": 78517.23
+        },
+        "cagr_anual_pct": {
+          "p5": 13.09,
+          "p50": 17.88,
+          "p95": 22.88
+        },
+        "prob_pérdida_nominal": 0.0,
+        "retiro_4pct_anual_usd_10k": {
+          "retiro_mensual_usd": 33.33,
+          "terminal_p5": 26315.2,
+          "terminal_p50": 41625.63,
+          "terminal_p95": 65278.18,
+          "prob_agotada_pct": 0.0,
+          "ingreso_total_p50": 4000.0,
+          "nota": "retiro fijo mensual sin ajuste por inflación; no modela impuestos ni retención"
+        }
+      },
+      "equal_weight": {
+        "status": "ok",
+        "metodo": "bootstrap i.i.d. de retornos mensuales históricos (ventana indicada) x 10.000 caminos x 120 meses; sin costos ni impuestos",
+        "acumulacion_usd_10k": {
+          "p5": 20744.17,
+          "p25": 25361.64,
+          "p50": 28996.44,
+          "p75": 33242.96,
+          "p95": 40425.83
+        },
+        "cagr_anual_pct": {
+          "p5": 7.57,
+          "p50": 11.23,
+          "p95": 14.99
+        },
+        "prob_pérdida_nominal": 0.0,
+        "retiro_4pct_anual_usd_10k": {
+          "retiro_mensual_usd": 33.33,
+          "terminal_p5": 14832.85,
+          "terminal_p50": 21855.89,
+          "terminal_p95": 31799.32,
+          "prob_agotada_pct": 0.0,
+          "ingreso_total_p50": 4000.0,
+          "nota": "retiro fijo mensual sin ajuste por inflación; no modela impuestos ni retención"
+        }
+      },
+      "cartera_A": {
+        "status": "ok",
+        "metodo": "bootstrap i.i.d. de retornos mensuales históricos (ventana indicada) x 10.000 caminos x 120 meses; sin costos ni impuestos",
+        "acumulacion_usd_10k": {
+          "p5": 15290.99,
+          "p25": 15505.68,
+          "p50": 15653.17,
+          "p75": 15795.74,
+          "p95": 16011.63
+        },
+        "cagr_anual_pct": {
+          "p5": 4.34,
+          "p50": 4.58,
+          "p95": 4.82
+        },
+        "prob_pérdida_nominal": 0.0,
+        "retiro_4pct_anual_usd_10k": {
+          "retiro_mensual_usd": 33.33,
+          "terminal_p5": 10315.4,
+          "terminal_p50": 10617.6,
+          "terminal_p95": 10913.1,
+          "prob_agotada_pct": 0.0,
+          "ingreso_total_p50": 4000.0,
+          "nota": "retiro fijo mensual sin ajuste por inflación; no modela impuestos ni retención"
+        }
+      },
+      "cartera_B": {
+        "status": "ok",
+        "metodo": "bootstrap i.i.d. de retornos mensuales históricos (ventana indicada) x 10.000 caminos x 120 meses; sin costos ni impuestos",
+        "acumulacion_usd_10k": {
+          "p5": 16197.36,
+          "p25": 18266.45,
+          "p50": 19775.06,
+          "p75": 21447.21,
+          "p95": 24042.54
+        },
+        "cagr_anual_pct": {
+          "p5": 4.94,
+          "p50": 7.06,
+          "p95": 9.17
+        },
+        "prob_pérdida_nominal": 0.0,
+        "retiro_4pct_anual_usd_10k": {
+          "retiro_mensual_usd": 33.33,
+          "terminal_p5": 11062.11,
+          "terminal_p50": 14054.98,
+          "terminal_p95": 17664.97,
+          "prob_agotada_pct": 0.0,
+          "ingreso_total_p50": 4000.0,
+          "nota": "retiro fijo mensual sin ajuste por inflación; no modela impuestos ni retención"
+        }
+      },
+      "cartera_C": {
+        "status": "ok",
+        "metodo": "bootstrap i.i.d. de retornos mensuales históricos (ventana indicada) x 10.000 caminos x 120 meses; sin costos ni impuestos",
+        "acumulacion_usd_10k": {
+          "p5": 20662.28,
+          "p25": 26641.56,
+          "p50": 31704.6,
+          "p75": 37697.13,
+          "p95": 47989.08
+        },
+        "cagr_anual_pct": {
+          "p5": 7.53,
+          "p50": 12.23,
+          "p95": 16.98
+        },
+        "prob_pérdida_nominal": 0.0,
+        "retiro_4pct_anual_usd_10k": {
+          "retiro_mensual_usd": 33.33,
+          "terminal_p5": 14741.65,
+          "terminal_p50": 24193.45,
+          "terminal_p95": 38432.87,
+          "prob_agotada_pct": 0.0,
+          "ingreso_total_p50": 4000.0,
+          "nota": "retiro fijo mensual sin ajuste por inflación; no modela impuestos ni retención"
+        }
+      },
+      "cartera_D": {
+        "status": "sin_datos_suficientes"
+      },
+      "cartera_E": {
+        "status": "sin_datos_suficientes"
+      }
+    }
+  },
+  "walk_forward": {
+    "universo": [
+      "ADC",
+      "DES",
+      "DHS",
+      "DLN",
+      "DON",
+      "DTD",
+      "EPR",
+      "GAIN",
+      "GLAD",
+      "GOOD",
+      "IEF",
+      "LQD",
+      "LTC",
+      "O",
+      "PSEC",
+      "SHY",
+      "TLT"
+    ],
+    "rebalanceo": "trimestral",
+    "entrenamiento_meses": 36,
+    "evaluacion_meses": 3,
+    "fechas_oos": [
+      "2020-01",
+      "2020-02",
+      "2020-03",
+      "2020-04",
+      "2020-05",
+      "2020-06",
+      "2020-07",
+      "2020-08",
+      "2020-09",
+      "2020-10",
+      "2020-11",
+      "2020-12",
+      "2021-01",
+      "2021-02",
+      "2021-03",
+      "2021-04",
+      "2021-05",
+      "2021-06",
+      "2021-07",
+      "2021-08",
+      "2021-09",
+      "2021-10",
+      "2021-11",
+      "2021-12",
+      "2022-01",
+      "2022-02",
+      "2022-03",
+      "2022-04",
+      "2022-05",
+      "2022-06",
+      "2022-07",
+      "2022-08",
+      "2022-09",
+      "2022-10",
+      "2022-11",
+      "2022-12",
+      "2023-01",
+      "2023-02",
+      "2023-03",
+      "2023-04",
+      "2023-05",
+      "2023-06",
+      "2023-07",
+      "2023-08",
+      "2023-09",
+      "2023-10",
+      "2023-11",
+      "2023-12",
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "resultados": {
+      "markowitz_max_sharpe": {
+        "status": "ok",
+        "meses_oos": 83,
+        "retorno_acumulado_pct": 37.57,
+        "retorno_anualizado_pct": 4.72,
+        "volatilidad_anual_pct": 13.8,
+        "sharpe": 0.138,
+        "max_drawdown_pct": -21.17,
+        "mejor_mes_pct": 11.92,
+        "peor_mes_pct": -12.25
+      },
+      "min_variance": {
+        "status": "ok",
+        "meses_oos": 83,
+        "retorno_acumulado_pct": 35.74,
+        "retorno_anualizado_pct": 4.52,
+        "volatilidad_anual_pct": 9.03,
+        "sharpe": 0.129,
+        "max_drawdown_pct": -17.48,
+        "mejor_mes_pct": 5.92,
+        "peor_mes_pct": -6.89
+      },
+      "risk_parity": {
+        "status": "ok",
+        "meses_oos": 83,
+        "retorno_acumulado_pct": 17.85,
+        "retorno_anualizado_pct": 2.4,
+        "volatilidad_anual_pct": 6.28,
+        "sharpe": -0.173,
+        "max_drawdown_pct": -9.4,
+        "mejor_mes_pct": 4.42,
+        "peor_mes_pct": -5.38
+      },
+      "equal_weight": {
+        "status": "ok",
+        "meses_oos": 83,
+        "retorno_acumulado_pct": 43.91,
+        "retorno_anualizado_pct": 5.4,
+        "volatilidad_anual_pct": 15.77,
+        "sharpe": 0.182,
+        "max_drawdown_pct": -25.36,
+        "mejor_mes_pct": 11.82,
+        "peor_mes_pct": -19.67
+      },
+      "SPY": {
+        "status": "ok",
+        "meses_oos": 83,
+        "retorno_acumulado_pct": 150.44,
+        "retorno_anualizado_pct": 14.19,
+        "volatilidad_anual_pct": 16.74,
+        "sharpe": 0.661,
+        "max_drawdown_pct": -23.93
+      }
+    },
+    "rebalances_recientes": [
+      {
+        "fecha": "2025-12-31",
+        "test_meses": 3,
+        "pesos_maxsharpe": [
+          {
+            "ticker": "DLN",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "DTD",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "GAIN",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "SHY",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "EPR",
+            "peso_pct": 14.54
+          }
+        ]
+      },
+      {
+        "fecha": "2026-03-31",
+        "test_meses": 3,
+        "pesos_maxsharpe": [
+          {
+            "ticker": "DHS",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "DLN",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "DTD",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "GAIN",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "SHY",
+            "peso_pct": 15.0
+          }
+        ]
+      },
+      {
+        "fecha": "2026-06-30",
+        "test_meses": 3,
+        "pesos_maxsharpe": [
+          {
+            "ticker": "LTC",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "SHY",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "DLN",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "DHS",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "DTD",
+            "peso_pct": 15.0
+          }
+        ]
+      },
+      {
+        "fecha": "2026-09-30",
+        "test_meses": 2,
+        "pesos_maxsharpe": [
+          {
+            "ticker": "DHS",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "DLN",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "DTD",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "GAIN",
+            "peso_pct": 15.0
+          },
+          {
+            "ticker": "LTC",
+            "peso_pct": 15.0
+          }
+        ]
+      }
+    ],
+    "nota": "En cada fecha de rebalanceo se estiman pesos con datos hasta esa fecha y se evalúan los 3 meses siguientes. SPY es benchmark sobre los mismos meses OOS."
+  }
+}

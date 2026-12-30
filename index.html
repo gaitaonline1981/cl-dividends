@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Crypto Lunaticos · Inteligencia de Dividendos</title>
+  <meta name="description" content="Dashboard de dividendos mensuales accesibles en BingX Stocks: ranking MDQS, carteras A-E, optimización, backtest, simulador y fiscalidad argentina.">
+  <meta name="theme-color" content="#05090c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="logo.svg" class="logo-img" alt="Crypto Lunaticos">
+      <div>
+        <h1>CRYPTO <span>LUNATICOS</span></h1>
+        <p><span id="brandSub">Inteligencia de Dividendos · </span><span id="hdrDate">—</span></p>
+      </div>
+    </div>
+    <div class="chips" id="hdrChips"></div>
+    <button class="bell" id="langBtn" title="Idioma">🌐 ES</button>
+    <button class="bell" id="btnBell" data-action="goto" data-tab="alertas" title="Alertas configuradas">🔔 <span id="alertCount">0</span></button>
+  </header>
+
+  <div id="offlineBanner" class="offline-banner hidden">Sin conexión — mostrando último corte guardado</div>
+
+  <nav class="tabs" id="mainTabs" aria-label="Secciones">
+    <button class="tab-btn active" data-tab="panel">◈ Panel</button>
+    <button class="tab-btn" data-tab="rankings">▤ Rankings</button>
+    <button class="tab-btn" data-tab="carteras">◫ Carteras A–E</button>
+    <button class="tab-btn" data-tab="calendario">▦ Calendario</button>
+    <button class="tab-btn" data-tab="simulador">∑ Simulador</button>
+    <button class="tab-btn" data-tab="fiscal">§ Fiscalidad AR</button>
+    <button class="tab-btn" data-tab="optimizacion">∿ Optimización & MC</button>
+    <button class="tab-btn" data-tab="backtest">↺ Backtest</button>
+    <button class="tab-btn" data-tab="comparar">⇄ Comparar</button>
+    <button class="tab-btn" data-tab="alertas">⚑ Alertas</button>
+    <button class="tab-btn" data-tab="intelligence">◇ Institutional Intelligence</button>
+  </nav>
+
+  <main id="app">
+    <div class="loader"><div class="spinner"></div><div>CARGANDO DATOS REALES…</div></div>
+  </main>
+
+  <footer>
+    <div><span id="footLine1">Crypto Lunaticos · Inteligencia de Dividendos · Datos: Yahoo Finance (precios/dividendos/fundamentales) + verificación HTTP de BingX Stocks (24/12/2026).</span></div>
+    <div style="margin-top:4px">Análisis de datos y educación financiera. <b>No es asesoramiento de inversión</b> ni recomendación personalizada. Rendimientos pasados no garantizan resultados futuros. Verificá disponibilidad, custodia y fiscalidad antes de operar.</div>
+  </footer>
+
+  <div class="overlay hidden" id="overlay" data-action="closeDrawer"></div>
+  <aside class="drawer" id="drawer" aria-label="Detalle del instrumento">
+    <div class="drawer-head">
+      <div>
+        <h3 id="drawerTitle">—</h3>
+        <div class="sub" id="drawerSub">—</div>
+      </div>
+      <button class="close" data-action="closeDrawer" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
